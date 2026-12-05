@@ -1,9 +1,11 @@
 package com.islami
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -14,15 +16,15 @@ import androidx.compose.ui.Modifier
 import com.islami.presentation.auth.LoginScreen
 import com.islami.presentation.auth.SessionState
 import com.islami.presentation.auth.SessionStateHolder
-import com.islami.presentation.home.HomeScreen
-import com.islami.presentation.feedback.FeedbackScreen
-import com.islami.presentation.notifications.NotificationScreen
 import com.islami.presentation.content.ContentScreen
-import com.islami.presentation.release.AppReleaseScreen
-import com.islami.presentation.ramadan.RamadanScreen
-import com.islami.presentation.stories.StoriesScreen
+import com.islami.presentation.feedback.FeedbackScreen
+import com.islami.presentation.home.HomeScreen
 import com.islami.presentation.navigation.Screen
 import com.islami.presentation.navigation.rememberNavigator
+import com.islami.presentation.notifications.NotificationScreen
+import com.islami.presentation.ramadan.RamadanScreen
+import com.islami.presentation.release.AppReleaseScreen
+import com.islami.presentation.stories.StoriesScreen
 import com.islami.presentation.theme.IslamiTheme
 import org.koin.compose.koinInject
 
@@ -33,8 +35,9 @@ fun App() {
 
     IslamiTheme {
         Surface(
-            modifier = Modifier.fillMaxSize(),
-            color = MaterialTheme.colorScheme.background
+            modifier = Modifier
+                .statusBarsPadding()
+                .fillMaxSize(),
         ) {
             if (sessionState is SessionState.Loading) {
                 Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
@@ -55,6 +58,7 @@ fun App() {
                         email = (sessionState as? SessionState.SignedIn)?.user?.email,
                         onLogout = session::logout
                     )
+
                     is Screen.Feedback -> FeedbackScreen(navigator)
                     is Screen.Notifications -> NotificationScreen(navigator)
                     is Screen.Content -> ContentScreen(navigator)

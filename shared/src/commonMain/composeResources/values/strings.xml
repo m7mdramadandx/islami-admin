@@ -1,0 +1,523 @@
+<resources>
+
+    <string name="app_open" translatable="false">ca-app-pub-4601862449342242/1221810961</string>
+    <string name="app_open_test" translatable="false">ca-app-pub-3940256099942544/3419835294</string>
+    <string name="notification_channel_name" translatable="false">1001</string>
+    <string name="notification_channel_description" translatable="false">description</string>
+    <string name="default_notification_channel_id" translatable="false">111</string>
+
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="share_app_msg">Discover "Islami" - your essential companion for Islamic duties. Simplify and enhance your spiritual journey. Download now!</string>
+
+    <string name="from">من</string>
+    <string name="prayer_verse">﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِين﴾</string>
+
+    <string name="app_name">islami</string>
+    <string name="app_name_staging" translatable="false">islami_staging</string>
+    <string name="welcome_msg">Welcome to islami</string>
+    <string name="daily_streak_chip_label">Daily streak</string>
+    <string name="daily_streak_invite_title">Start today</string>
+    <string name="daily_streak_invite_body">Open the app every day to grow your streak.</string>
+    <string name="daily_streak_a11y_zero">Daily streak not started. Open the app each day to begin.</string>
+    <string name="next_prayer_until_label">Until %1$s</string>
+
+    <plurals name="daily_streak_a11y">
+        <item quantity="one">%d day streak</item>
+        <item quantity="other">%d day streak</item>
+    </plurals>
+
+    <!--    dashboard list screen-->
+    <string-array name="features">
+        <item>Prayer times</item>
+        <item>Quran</item>
+        <item>Ramadan</item>
+        <item>Quote of the day</item>
+        <item>Stories</item>
+        <item>Azkar and Duas</item>
+        <item>Sebha</item>
+        <item>Calendar</item>
+        <item>Qibla</item>
+        <item>Mosques</item>
+        <item>Quotes</item>
+        <item>Family tree</item>
+        <item>Allah names</item>
+        <item>Topics</item>
+        <item>Videos</item>
+        <item>More</item>
+        <item>Settings</item>
+        <item>How you feel?</item>
+        <item>Islamic Radio</item>
+    </string-array>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="prayer_times">Prayer times</string>
+    <string name="prayer_times_widget_description">Display today\'s prayer times on your home screen.</string>
+    <string name="quran">Quran</string>
+    <string name="quote_of_day">Quote of the day</string>
+    <string name="quote_of_day_widget_description">Display a daily verse, hadith, or dhikr on your home screen.</string>
+    <string name="quote_of_day_subtitle">Daily hadith, verse, and dhikr — reflect and share the barakah.</string>
+    <string name="quote_of_day_empty_hint">Choose a tab above to load today\'s selection.</string>
+    <string name="stories">Stories</string>
+    <string name="how_you_feel">How you feel?</string>
+    <string name="azkar_and_duas">Azkar and Duas</string>
+    <string name="azkar_categories_subtitle">Choose a category to view adhkar</string>
+    <string name="category_details_empty">No content in this category.</string>
+    <string name="duas_categories_subtitle">Choose how you feel to see related supplications</string>
+    <string name="sebha">Sebha</string>
+    <string name="calendar">Calendar</string>
+    <string name="qibla">Qibla</string>
+    <string name="mosques">Mosques</string>
+    <string name="quotes">Quotes</string>
+    <string name="family_tree">Family tree</string>
+    <string name="allah_names">Allah names</string>
+    <string name="allah_names_subtitle">The beautiful names of Allah — tap a name to read it in full.</string>
+    <string name="search_allah_names">Search Arabic or English</string>
+    <string name="allah_names_empty_search">No names match your search.</string>
+    <string name="allah_names_detail_number">No. %1$d</string>
+    <string name="topics">Topics</string>
+    <string name="videos">Videos</string>
+    <string name="more">More</string>
+    <string name="settings">Settings</string>
+    <string name="new_label">New</string>
+
+    <string name="widget_hint_title">New: Home Screen Widgets!</string>
+    <string name="widget_hint_body">Stay connected to your spiritual journey with our new widgets. You can now see prayer times and daily verses directly on your home screen.\n\nTo add them, long-press your home screen, select "Widgets", and find "islami".</string>
+
+    <!--    islamic radio screen-->
+    <string name="radio_feature_title">Islamic radio</string>
+    <string name="radio_player_title">Now playing</string>
+    <string name="radio_live_badge">LIVE</string>
+    <string name="radio_streaming_hint">Streaming audio — tap play to listen</string>
+    <string name="radio_empty">No stations available</string>
+    <string name="radio_station_missing">This station could not be opened</string>
+    <string name="radio_playback_failed">Could n\'t play this station. Check your connection and try again.</string>
+
+    <string name="hadiths">Hadiths</string>
+    <string name="quranic_verses">Quranic verses</string>
+
+    <!--    family tree screen-->
+    <string name="prophetsFamilyTree">Prophets family tree</string>
+    <string name="muhammadFamilyTree">Muhammad family tree</string>
+
+    <!--    settings screen-->
+    <string name="switch_to_arabic_language">Switch to Arabic language</string>
+    <string name="notification">Notification</string>
+    <string name="quran_theme">Quran theme</string>
+    <string name="quran_font_size">Quran font size</string>
+    <string name="azan_settings">Azan settings</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="what_you_read">What you read</string>
+    <string name="clear_data">Clear Data</string>
+    <string name="we_care_and_so_do_you">We care, and so do you.\nEvery ad you see helps us donate to charities making a real impact.</string>
+
+    <!--    azan setting screen-->
+    <string name="abd_al_bast">الشيخ عبد الباسط عبد الصمد</string>
+    <string name="ali_muhammad_mla">الشيخ علي محمد ملا</string>
+    <string name="naser_alqtamy">الشيخ ناصر القطامي</string>
+
+    <!--    setting screen-->
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="urdu">Urdu</string>
+    <string name="appearance">Appearance</string>
+    <string name="system">System</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+
+    <!--    prayer times screen-->
+    <string name="see_full_month">See full month</string>
+    <string name="_00_00">00:00</string>
+    <string name="location">location</string>
+
+    <!--    quote of day screen-->
+
+    <!--    more screen-->
+    <string name="send_feedback">Send us Feedback</string>
+    <string name="share_app">Share our application</string>
+    <string name="rate_app">Rate our application</string>
+    <string name="app_versions">App versions</string>
+    <string name="current_version">Current version</string>
+    <string name="whats_new">What\'s new</string>
+    <string name="email_optional">Email (optional)</string>
+    <string name="phone_optional">Phone (optional)</string>
+
+
+    <string name="feedback_sent_successfully">Feedback sent successfully. Thank you!</string>
+    <string name="send">Send</string>
+    <string name="share">Share</string>
+    <string name="options">Options</string>
+    <string name="muezzin_islami">Muezzin islami</string>
+    <string name="azan">azan</string>
+    <string name="now_is_the_time_for_prayer">🕌 Now is the time for %1$s prayer</string>
+    <string name="rotate_your_phone">Rotate your phone for the accurate qibla</string>
+    <string name="enable_location_for_accurate_direction">Enable location for accurate qibla direction</string>
+    <string name="right_direction_founded">Right direction founded!</string>
+    <string name="qibla_compass_calibrating">Calibrating…</string>
+    <string name="qibla_compass_direction">Qibla: %.0f° %s</string>
+    <string name="qibla_compass_heading">Heading: %.0f°</string>
+    <string name="qibla_compass_aligned">Aligned!</string>
+    <string name="qibla_compass_turn_right">Turn right %.0f°</string>
+    <string name="qibla_compass_turn_left">Turn left %.0f°</string>
+
+    <!--    sebha screen-->
+    <string name="tasbeeh">Tasbeeh</string>
+    <string name="sebha_details">Sebha Details</string>
+    <string name="tasbeeh_name">Enter tasbeeh name</string>
+    <string name="have_you_dhikr_today">Have you dhikr today?</string>
+
+    <!--    quote of day screen-->
+    <string name="hadith_of_day">Hadith of day</string>
+    <string name="verse_of_day">Verse of day</string>
+    <string name="zekr_of_day">zekr of day</string>
+
+    <!--    calendar screen-->
+    <string name="hijri">Hijri</string>
+    <string name="gregorian">Gregorian</string>
+    <string name="convert">Convert</string>
+
+    <!--    month-->
+    <string name="muharram">Muhrram</string>
+    <string name="safar">Safar</string>
+    <string name="rabeAwl">Rabi\' al-Awl</string>
+    <string name="rabeAkhr">Rabi\' al-Aakhr</string>
+    <string name="jamadAwl">Jamad al-Awl</string>
+    <string name="jamadAkhr">Jamad al-Akhr</string>
+    <string name="rajab">Rajab</string>
+    <string name="shaban">Sha\'ban</string>
+    <string name="ramadan">Ramadan</string>
+    <string name="shawal">Shawwal</string>
+    <string name="dhuKeada">Dhu al-Qi‘dah</string>
+    <string name="dhuHija">Dhu al-Hijjah</string>
+
+
+    <!--    prayer-->
+    <string name="day">Day</string>
+    <string name="imsak">Imsak</string>
+    <string name="fajr">Fajr</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="dhuhr">Dhuhr</string>
+    <string name="asr">Asr</string>
+    <string name="maghrib">Maghrib</string>
+    <string name="isha">Isha</string>
+    <string name="prayer_times_at">Prayer times at %1$s</string>
+    <string-array name="prayers">
+        <item>Imsak</item>
+        <item>Fajr</item>
+        <item>Sunrise</item>
+        <item>Dhuhr</item>
+        <item>Asr</item>
+        <item>Maghrib</item>
+        <item>Isha</item>
+    </string-array>
+
+    <!--    mosques-->
+    <string name="new_mosques">New Mosques!</string>
+    <string name="as_you_have_changed_your_location">As you have changed your location we could find new mosques for you</string>
+    <string name="search">search</string>
+    <string name="meter">%d meter</string>
+    <string name="mosque">mosque</string>
+
+    <!--    ramadan-->
+    <string name="duas_of_day">Dua the of day</string>
+    <string name="prayer_ramadan_times">Ramadan Prayer Times</string>
+    <string name="ramadan_calendar">Ramadan Calendar</string>
+    <string name="date">Date</string>
+    <string name="islamic_date">Islamic Date</string>
+    <string name="sehor">Sehor</string>
+    <string name="iftar">Iftar</string>
+    <string name="ramadan_schedule_empty">No schedule data. Make sure prayer times are loaded, or try again later.</string>
+    <string name="ramadan_schedule">Ramadan schedule</string>
+    <string name="ramadan_duas">Ramadan\'s Duas</string>
+    <string name="share_duas">Here\'s a powerful Islamic dua for reflection and inspiration</string>
+
+    <!--    quran-->
+    <string name="quran_verse_number" translatable="false">{%d}</string>
+    <string name="quran_hizb_number" translatable="false">حزب رقم %s</string>
+    <string name="search_by_surah">Surah name</string>
+    <string name="search_by_juz">Juz\' name</string>
+    <string name="filter_by_surah">Surahs</string>
+    <string name="filter_by_juz">Juz\'</string>
+    <string name="search_surah_or_ayah">Surah name or a word from an ayah</string>
+    <string name="search_juz_or_ayah">Juz\' name or a word from an ayah</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="khatma_bookmark_badge">Khatma · page %1$s</string>
+    <string name="free_bookmark_badge">Free reading · page %1$s</string>
+    <string name="quran_reading_history">Quran reading history</string>
+    <string name="surah_name">Surah name</string>
+    <string name="did_you_finish">Are you done?</string>
+    <string name="page_number">page (%d)</string>
+    <string name="finish_reading_message">The bookmark will be set on %1$s, page %2$d</string>
+    <string name="bookmark_details">%1$s page (%2$d)</string>
+    <string name="tafsir_ayah_num">tafsir ayah number (%d)</string>
+    <string name="hizbNumber">hizb number</string>
+    <string name="downloading_in_progress">Downloading in progress</string>
+    <string name="cancel_download">Cancel download</string>
+    <string name="downloaded_successfully">Downloaded successfully</string>
+    <string name="download_cancelled">Download cancelled</string>
+    <string name="sorry_this_is_downloaded">Sorry!, this audio is downloaded before</string>
+    <string name="connect_network_to_play">"غير متصل بالأنترنت والملف غير محمل أيضأ"</string>
+    <string name="tafsir">tafsir</string>
+    <string-array name="quran_frame">
+        <item>Gold</item>
+        <item>Red</item>
+        <item>Blue</item>
+        <item>Green</item>
+    </string-array>
+
+    <!--    Tabs-->
+    <string name="read">Read</string>
+    <string name="watch">Watch</string>
+    <string name="listen">Listen</string>
+
+    <!--    default tasbeeh-->
+    <string name="tasbeeh_subhanallah">Subhanallah</string>
+    <string name="tasbeeh_alhamdulillah">Alhamdulillah</string>
+    <string name="tasbeeh_allahu_akbar">Allahu Akbar</string>
+    <string name="tasbeeh_tahleel">La ilaha illallah</string>
+    <string name="tasbeeh_fatima">Subhanallah (33x), Alhamdulillah (33x), Allahu Akbar (34x)</string>
+    <string name="tasbeeh_heavy_scales">Subhanallahi wa bihamdihi, Subhanallahil Azeem</string>
+    <string name="tasbeeh_astaghfirullah">Astaghfirullah</string>
+
+    <!--    Array-->
+    <string-array name="weekdays">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+
+    <string-array name="custom_weekdays">
+        <item>Sn</item>
+        <item>Mn</item>
+        <item>Tu</item>
+        <item>We</item>
+        <item>Th</item>
+        <item>Fr</item>
+        <item>St</item>
+    </string-array>
+
+    <string-array name="custom_months">
+        <item>Muharram</item>
+        <item>Safar</item>
+        <item>Rabi al-Awl</item>
+        <item>Rabi al-Akhr</item>
+        <item>Jumad al-Awl</item>
+        <item>Jumad al-Akhr</item>
+        <item>Rajab</item>
+        <item>Shaaban</item>
+        <item>Ramadan</item>
+        <item>Shawwal</item>
+        <item>Dhu al-Qidah</item>
+        <item>Dhu al-Hijjah</item>
+    </string-array>
+
+    <!--    dialogue -->
+    <string name="please_give_details_on_the_issue_or_provide_general_feedback">Please provide details of the issue or provide general feedback</string>
+    <string name="couldYouRateThisArticle">Could you rate this article?</string>
+    <string name="soft_update_title">New Update Available</string>
+    <string name="soft_update_message">islami recommends that you update to the latest version for new features and improvements</string>
+    <string name="force_update_title">Update Required</string>
+    <string name="force_update_message">To ensure app security and functionality, you must update to the latest version.</string>
+    <string name="permission_notification_title">Notifications permission needed</string>
+    <string name="permission_notification_body">Enable notifications to stay up-to-date with the latest news and reminders.</string>
+    <string name="permission_notification_settings_title">Notifications denied</string>
+    <string name="permission_notification_settings_body">Notifications were denied. To get reminders and updates, please enable notifications in app settings.</string>
+    <string name="permission_alarm_title">Alarm permission needed</string>
+    <string name="permission_alarm_body">Allow exact alarms for timely prayer reminders and azkar notifications.</string>
+    <string name="permission_alarm_settings_title">Alarm permission denied</string>
+    <string name="permission_alarm_settings_body">Alarm permission was denied. To get prayer and azkar reminders, please enable it in app settings.</string>
+    <string name="permission_location_title">Location permission needed</string>
+    <string name="permission_location_body">Enable location services for accurate prayer times based on your current location. Enjoy precise prayer timings tailored to you by enabling location now</string>
+    <string name="permission_location_settings_title">Location denied</string>
+    <string name="permission_location_settings_body">Location access was denied. To get accurate prayer times, please enable location in app settings.</string>
+    <string name="try_again">Try again</string>
+    <string name="not_now">Not now</string>
+    <string name="permission_title">Permission needed</string>
+    <string name="permission_body">Sadly, islami will not work without location permission, in order to get prayer times</string>
+    <string name="attention">Note!</string>
+    <string name="would_you_like_to_add_default_tasbeeh">Would you like to add default tasbeeh?</string>
+    <string name="disable_ads_title">Please note that the profit from advertising contributes to various ongoing alms</string>
+    <string name="download_image">Download image</string>
+    <string name="would_you_like_to_download_image">Would you like to download this image</string>
+    <string name="delete_data_title">Confirm Data Deletion</string>
+    <string name="delete_data_body">Are you sure you want to delete all locally saved data? This action will permanently remove all data collected from the user and cannot be undone.</string>
+    <string name="feedback_title">We value your input!</string>
+    <string name="feedback_body">Your feedback helps us grow! Take a moment to share your thoughts and help us improve your experience. Thank you for your support!</string>
+    <string name="attach_screenshot">Attach screenshot</string>
+    <string name="remove_attachment">Remove attachment</string>
+    <string name="sending">Sending…</string>
+    <string name="feedback_sent_failed">Failed to send feedback. Please try again.</string>
+
+    <!--    dialogue action button-->
+    <string name="back">back</string>
+    <string name="agree">Agree</string>
+    <string name="no_need">No Need</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="add">Add</string>
+    <string name="reset">Reset</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="update">Update</string>
+    <string name="exit">Exit</string>
+    <string name="open_app_settings">Open app settings</string>
+
+    <!--    notification-->
+    <string name="azkar_notification_title">Azkar and du\'a are waiting for you.</string>
+    <string name="friday_reminder_title">It\'s Friday!</string>
+    <string name="kahf_reminder_body">Don\'t forget to read Surah Al-Kahf today.</string>
+    <string name="notification_sound">Notification Sound</string>
+    <string name="azan_sound">Azan</string>
+    <string name="bismillah_sound">Bismillah</string>
+    <string name="saly_ala_mohamed_0_sound">Saly Ala Mohamed 1</string>
+    <string name="saly_ala_mohamed_1_sound">Saly Ala Mohamed 2</string>
+    <string-array name="push_azkar">
+        <!-- Tawheed & Tawakkal (Monotheism & Reliance) -->
+        <item>Allah is sufficient for me, there is no deity except Him, in Him I put my trust, and He is the Lord of the Great Throne</item>
+        <item>There is no power and no strength except with Allah, the Most High, the Most Great</item>
+        <item>Glory be to Allah and praise be to Him, glory be to Allah the Most Great</item>
+
+        <!-- General Needs & Rizq (Sustenance) -->
+        <item>My Lord, indeed I am in need of whatever good You send down to me</item>
+        <item>O Allah, I ask You for beneficial knowledge, good provision, and accepted deeds</item>
+        <item>O Allah, suffice me with what is lawful against what is forbidden, and make me independent of others by Your bounty</item>
+
+        <!-- Protection & Refuge -->
+        <item>In the name of Allah, with whose name nothing can cause harm on earth or in heaven, and He is the All-Hearing, the All-Knowing</item>
+        <item>I seek refuge in the perfect words of Allah from the evil of what He has created</item>
+        <item>O Allah, I seek refuge in You from worry and grief, and I seek refuge in You from incapacity and laziness</item>
+        <item>O Allah, I seek refuge in You from the decline of Your blessings, the turning away of Your well-being, the sudden onset of Your punishment, and all of Your displeasure</item>
+
+        <!-- Dua for Hereafter & Deen -->
+        <item>Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire</item>
+        <item>O Allah, set right for me my religion which is the safeguard of my affairs, and set right for me my worldly affairs in which my livelihood lies</item>
+
+        <!-- Heart & Faith -->
+        <item>O Turner of hearts, make my heart firm upon Your religion</item>
+        <item>O Allah, I ask You for Your love, the love of those who love You, and the love of deeds that bring me closer to Your love</item>
+        <item>O Allah, increase us and do not decrease us, honor us and do not disgrace us, give us and do not deprive us</item>
+
+        <!-- Health & Well-being -->
+        <item>O Allah, I ask You for well-being in this world and the Hereafter</item>
+        <item>O Allah, grant my body well-being, grant my hearing well-being, grant my sight well-being</item>
+
+        <!-- Forgiveness & Mercy -->
+        <item>Our Lord, do not take us to account if we forget or make mistakes</item>
+        <item>O Allah, forgive my sin, expand my home, and bless my provision</item>
+
+        <!-- Family & Children -->
+        <item>My Lord, grant me righteous offspring</item>
+        <item>Our Lord, grant us from our spouses and children comfort to our eyes, and make us leaders for the righteous</item>
+
+        <!-- Relief from Distress -->
+        <item>There is no deity except You, glory be to You, indeed I was among the wrongdoers</item>
+        <item>O Allah, I hope for Your mercy, so do not leave me to myself for the blink of an eye, and set right all my affairs</item>
+
+        <!-- Sustenance & Provision -->
+        <item>O Allah, bless our provision, bless our health, and bless our lives</item>
+    </string-array>
+
+    <!--    Error Message-->
+    <string name="no_Internet">No Internet Connection</string>
+    <string name="nothing_matched_your_search">Nothing matched your search</string>
+    <string name="enable_location_for_accurate_prayer_time">Enable Location for Accurate Prayer Times</string>
+    <string name="something_went_wrong">Something Went Wrong</string>
+    <string name="no_words_to_send">No words to send</string>
+    <string name="please_type_tasbeeh">Please type the tasbeeh</string>
+    <string name="only_current_month">Only current month you can view</string>
+    <string name="your_search_is_not_found">your search is not found…</string>
+
+    <!--    Success Message-->
+    <string name="switched_to_verses">Switched to verses</string>
+    <string name="switched_to_hadiths">Switched to hadiths</string>
+    <string name="thanks_for_your_time">Thanks for your time</string>
+    <string name="added">Added</string>
+    <string name="deleted">Deleted</string>
+    <string name="saved">Saved</string>
+    <string name="sorry_we_are_solving_problems_now">Sorry!, we are solving problems now</string>
+    <string name="show_ads">Show advertisements</string>
+
+    <!-- Quran: khatma, bookmarks, history, search -->
+    <string name="khatma">Khatma</string>
+    <string name="khatma_start_prompt">Plan to complete the Quran and track your daily pages</string>
+    <string name="khatma_intro">Choose how many days you want to complete the Quran in. A page counts as read after you stay on it for 10 seconds.</string>
+    <string name="khatma_choose_duration">Complete in</string>
+    <string name="khatma_start">Start khatma</string>
+    <string name="khatma_daily_reminder">Daily reminder</string>
+    <string name="khatma_reminder_custom">Custom time</string>
+    <string name="khatma_reminder_time">Reminder time</string>
+    <string name="khatma_pages_read">%1$d of %2$d pages read</string>
+    <string name="khatma_day_of">Day %1$d of %2$d</string>
+    <string name="khatma_done_today">Today\'s portion is done</string>
+    <string name="khatma_completed">Khatma completed, may Allah accept it</string>
+    <string name="khatma_continue_reading">Continue reading</string>
+    <string name="khatma_next_page">Next: %1$s, page %2$d</string>
+    <string name="khatma_stop">Stop khatma</string>
+    <string name="khatma_stop_confirm_title">Stop this khatma?</string>
+    <string name="khatma_stop_confirm_body">Your progress in this khatma will be deleted.</string>
+    <string name="khatma_start_new">Start a new khatma</string>
+    <string name="khatma_reminder_title">Your daily Quran portion</string>
+    <string name="khatma_setup_title">Plan your khatma</string>
+    <string name="khatma_card_start_title">Start a khatma</string>
+    <string name="khatma_start_short">Start</string>
+    <string name="khatma_today_portion">Today\'s portion</string>
+    <string name="khatma_pages_range">Pages %1$d – %2$d</string>
+    <string name="khatma_read_today_of">%1$d of %2$d pages read today</string>
+    <string name="khatma_pages_of_total">%1$d / %2$d pages</string>
+    <string name="khatma_stat_day">Day</string>
+    <string name="khatma_stat_per_day">Pages a day</string>
+    <string name="khatma_stat_days_left">Days left</string>
+    <string name="khatma_badge_on_track">On track</string>
+    <string name="khatma_badge_behind">Behind</string>
+    <string name="khatma_badge_done">Done today</string>
+    <string name="khatma_badge_overdue">Overdue</string>
+    <string name="khatma_last_7_days">Last 7 days</string>
+    <string name="khatma_week_chart_desc">Pages read in the last 7 days</string>
+    <string name="khatma_daily_target_line">Daily target: %d pages</string>
+    <string name="khatma_juz_map">Juz progress</string>
+    <string name="khatma_juz_progress">Juz %1$d · %2$d of %3$d pages</string>
+    <string name="khatma_juz_hint">Tap a juz to see its pages</string>
+    <string name="khatma_day_value" translatable="false">%1$d/%2$d</string>
+    <string name="just_now">Just now</string>
+    <string name="no_history">No reading history yet</string>
+    <string name="no_history_hint">Pages you read will appear here.</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_confirm">Delete all reading history?</string>
+    <string name="add_bookmark">Add bookmark</string>
+    <string name="remove_bookmark">Remove bookmark</string>
+    <string name="search_result_location">%1$s · Ayah %2$d</string>
+    <plurals name="khatma_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="khatma_pages_per_day">
+        <item quantity="one">%d page a day</item>
+        <item quantity="other">%d pages a day</item>
+    </plurals>
+    <plurals name="khatma_pages_left_today">
+        <item quantity="one">%d page left today</item>
+        <item quantity="other">%d pages left today</item>
+    </plurals>
+    <plurals name="khatma_behind">
+        <item quantity="one">Behind schedule: %d page to catch up</item>
+        <item quantity="other">Behind schedule: %d pages to catch up</item>
+    </plurals>
+    <plurals name="khatma_overdue">
+        <item quantity="one">Plan time is over: %d page left</item>
+        <item quantity="other">Plan time is over: %d pages left</item>
+    </plurals>
+    <plurals name="khatma_reminder_body">
+        <item quantity="one">%d page left today to stay on track</item>
+        <item quantity="other">%d pages left today to stay on track</item>
+    </plurals>
+    <plurals name="search_results_count">
+        <item quantity="one">%d result</item>
+        <item quantity="other">%d results</item>
+    </plurals>
+</resources>

@@ -21,13 +21,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ExitToApp
-import androidx.compose.material.icons.automirrored.filled.List
-import androidx.compose.material.icons.filled.DateRange
-import androidx.compose.material.icons.filled.Email
-import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CardDefaults
@@ -47,7 +41,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -58,6 +52,13 @@ import com.islami.presentation.navigation.Screen
 import com.islami.presentation.theme.IslamiBrand
 import islami_kmp.shared.generated.resources.Res
 import islami_kmp.shared.generated.resources.ic_app
+import islami_kmp.shared.generated.resources.ic_dua_hands
+import islami_kmp.shared.generated.resources.ic_half_moon
+import islami_kmp.shared.generated.resources.ic_mail
+import islami_kmp.shared.generated.resources.ic_notification_bell
+import islami_kmp.shared.generated.resources.ic_settings
+import islami_kmp.shared.generated.resources.ic_stories
+import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.koinInject
 
@@ -67,7 +68,7 @@ private val MaxContentWidth = 1100.dp
 private data class Feature(
     val title: String,
     val description: String,
-    val icon: ImageVector,
+    val icon: DrawableResource,
     val screen: Screen
 )
 
@@ -75,37 +76,37 @@ private val features = listOf(
     Feature(
         "Azkar & Duas",
         "Edit the azkar and duas the app downloads. Every publish is backed up.",
-        Icons.Default.Star,
+        Res.drawable.ic_dua_hands,
         Screen.Content
     ),
     Feature(
         "Ramadan Duas",
         "The dua, title and background for each day of Ramadan.",
-        Icons.Default.DateRange,
+        Res.drawable.ic_half_moon,
         Screen.Ramadan
     ),
     Feature(
         "Stories",
         "The prophets' stories: cover, title, brief and the full text.",
-        Icons.AutoMirrored.Filled.List,
+        Res.drawable.ic_stories,
         Screen.Stories
     ),
     Feature(
         "Notifications",
         "Send a push notification to a topic or a single device.",
-        Icons.Default.Notifications,
+        Res.drawable.ic_notification_bell,
         Screen.Notifications
     ),
     Feature(
         "Feedback",
         "Read and clean up the messages users send from the app.",
-        Icons.Default.Email,
+        Res.drawable.ic_mail,
         Screen.Feedback
     ),
     Feature(
         "App Releases",
         "Store and minimum versions, update prompts and release notes.",
-        Icons.Default.Settings,
+        Res.drawable.ic_settings,
         Screen.Releases
     )
 )
@@ -328,7 +329,12 @@ private fun FeatureCard(feature: Feature, modifier: Modifier, onClick: () -> Uni
                     .background(colors.primary.copy(alpha = 0.12f)),
                 contentAlignment = Alignment.Center
             ) {
-                Icon(feature.icon, contentDescription = null, tint = colors.secondary)
+                Image(
+                    modifier = Modifier.size(28.dp),
+                    painter = painterResource(feature.icon),
+                    contentDescription = null,
+                    colorFilter = ColorFilter.tint(colors.secondary)
+                )
             }
             Spacer(Modifier.width(16.dp))
             Column(modifier = Modifier.weight(1f)) {

@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="copied_to_clipboard">نسخ إلى الحافظة</string>
+    <string name="share_app_msg">اكتشف "إسلامي" - رفيقك الأساسي للواجبات الإسلامية. سهّل وعزّز رحلتك الروحية. حمّلها الآن!</string>
+
+    <string name="from">من</string>
+    <string name="prayer_verse">﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِين﴾</string>
+
+    <string name="app_name">إسلامي</string>
+    <string name="welcome_msg">أهلاً بك في إسلامي</string>
+    <string name="daily_streak_chip_label">تتابع يومي</string>
+    <string name="daily_streak_invite_title">ابدأ اليوم</string>
+    <string name="daily_streak_invite_body">افتح التطبيق يوميًا ليزيد تتابعك.</string>
+    <string name="daily_streak_a11y_zero">التتابع اليومي لم يبدأ بعد. افتح التطبيق كل يوم للبدء.</string>
+    <string name="next_prayer_until_label">حتى %1$s</string>
+
+    <plurals name="daily_streak_a11y">
+        <item quantity="zero">%d يوم تتابع</item>
+        <item quantity="one">يوم واحد تتابع</item>
+        <item quantity="two">يومان تتابع</item>
+        <item quantity="few">%d أيام تتابع</item>
+        <item quantity="many">%d يومًا تتابع</item>
+        <item quantity="other">%d يوم تتابع</item>
+    </plurals>
+
+    <!--    dashboard list screen-->
+    <string-array name="features">
+        <item>أوقات الصلاه</item>
+        <item>القرآن الكريم</item>
+        <item>شهر رمضان</item>
+        <item>نصوص اليوم</item>
+        <item>قصص</item>
+        <item>أذكار و أدعية</item>
+        <item>السبحة</item>
+        <item>التقويم</item>
+        <item>القبلة</item>
+        <item>المساجد</item>
+        <item>نصوص</item>
+        <item>شجرة العائلة</item>
+        <item>اسماء الله الحسنى</item>
+        <item>موضوعات</item>
+        <item>فديوهات</item>
+        <item>المزيد</item>
+        <item>الإعدادات</item>
+        <item>بماذا تشعر؟</item>
+        <item>راديو إسلامي</item>
+    </string-array>
+
+    <string name="dashboard">الصفحة الؤئيسية</string>
+    <string name="prayer_times">أوقات الصلاه</string>
+    <string name="prayer_times_widget_description">عرض مواقيت الصلاة اليوم على شاشتك الرئيسية.</string>
+    <string name="quran">القرآن الكريم</string>
+    <string name="stories">قصص</string>
+    <string name="how_you_feel">بماذا تشعر؟</string>
+    <string name="quote_of_day">نصوص اليوم</string>
+    <string name="quote_of_day_widget_description">عرض آية أو حديث أو ذكر يومي على شاشتك الرئيسية.</string>
+    <string name="quote_of_day_subtitle">حديث وآية وذكر يومي — تدبّر وانشر الأجر.</string>
+    <string name="quote_of_day_empty_hint">اختر تبويبًا أعلاه لعرض محتوى اليوم.</string>
+    <string name="azkar_and_duas">أذكار و أدعية</string>
+    <string name="azkar_categories_subtitle">اختر قسمًا لعرض الأذكار</string>
+    <string name="category_details_empty">لا يوجد محتوى في هذا القسم.</string>
+    <string name="duas_categories_subtitle">اختر مشاعرك لعرض الأدعية المناسبة</string>
+    <string name="sebha">السبحة</string>
+    <string name="calendar">التقويم</string>
+    <string name="qibla">القبلة</string>
+    <string name="mosques">المساجد</string>
+    <string name="quotes">نصوص</string>
+    <string name="family_tree">شجرة العائلة</string>
+    <string name="allah_names">اسماء الله الحسنى</string>
+    <string name="allah_names_subtitle">أسماء الله الحسنى — اضغط على الاسم لعرضه بشكل أوضح.</string>
+    <string name="search_allah_names">ابحث بالعربية أو الإنجليزية</string>
+    <string name="allah_names_empty_search">لا توجد أسماء مطابقة لبحثك.</string>
+    <string name="allah_names_detail_number">رقم %1$d</string>
+    <string name="topics">موضوعات</string>
+    <string name="videos">فديوهات</string>
+    <string name="more">المزيد</string>
+    <string name="settings">الإعدادات</string>
+    <string name="new_label">جديد</string>
+
+    <string name="widget_hint_title">جديد: ويدجت الشاشة الرئيسية!</string>
+    <string name="widget_hint_body">ابق على اتصال برحلتك الروحية مع الويدجت الجديدة. يمكنك الآن رؤية أوقات الصلاة والآيات اليومية مباشرة على شاشتك الرئيسية.\n\nلإضافتها، اضغط مطولاً على الشاشة الرئيسية، اختر "ويدجت" (Widgets)، وابحث عن "إسلامي".</string>
+
+    <string name="radio_feature_title">راديو إسلامي</string>
+    <string name="radio_player_title">التشغيل</string>
+    <string name="radio_live_badge">مباشر</string>
+    <string name="radio_streaming_hint">بث صوتي — اضغط تشغيل للاستماع</string>
+    <string name="radio_empty">لا توجد إذاعات</string>
+    <string name="radio_station_missing">تعذر فتح هذه الإذاعة</string>
+    <string name="radio_playback_failed">تعذر تشغيل هذه الإذاعة, تحقق من الاتصال وحاول مرة أخرى.</string>
+
+    <string name="hadiths">أحاديث</string>
+    <string name="quranic_verses">آيات قرآنية</string>
+
+    <!--    family tree screen-->
+    <string name="prophetsFamilyTree">شجرة عائلة الأنبياء</string>
+    <string name="muhammadFamilyTree">شجرة عائلة سيدنا محمد ﷺ</string>
+
+    <!--    settings screen-->
+    <string name="switch_to_arabic_language">تحويل إلى اللغة الأردية</string>
+    <string name="notification">التنبيهات</string>
+    <string name="quran_theme">مظهر المصحف</string>
+    <string name="quran_font_size">حجم خط المصحف</string>
+    <string name="azan_settings">إعدات الآذان</string>
+    <string name="bookmarks">العلامات المرجعية</string>
+    <string name="bookmark">وضع علامة</string>
+    <string name="what_you_read">علامة المصحف</string>
+    <string name="clear_data">مسح البيانات</string>
+    <string name="we_care_and_so_do_you">نحن نهتم، وكذلك أنت.
+كل إعلان تشاهده يساعدنا في التبرع للجمعيات الخيرية التي تُحدث فرقًا حقيقيًا.</string>
+
+    <string name="muezzin_islami">مؤذن إسلامي</string>
+    <string name="now_is_the_time_for_prayer"> 🕌 حان الآن موعد آذان صلاه %1$s</string>
+    <string name="azan">الآذان</string>
+
+    <!--    azan setting screen-->
+    <string name="abd_al_bast">الشيخ عبد الباسط عبد الصمد</string>
+    <string name="ali_muhammad_mla">الشيخ علي محمد ملا</string>
+    <string name="naser_alqtamy">الشيخ ناصر القطامي</string>
+
+    <!--    setting screen-->
+    <string name="language">اللغة</string>
+    <string name="english">الإنجليزية</string>
+    <string name="arabic">العربية</string>
+    <string name="urdu">الأردية</string>
+    <string name="appearance">المظهر</string>
+    <string name="system">حسب إعدادات النظام</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+
+    <!--    prayer times screen-->
+    <string name="see_full_month">رؤية الشهر كامل</string>
+    <string name="_00_00">00:00</string>
+    <string name="location">الموقع</string>
+
+    <!--    quote of day screen-->
+    <string name="hadith_of_day">حديث اليوم</string>
+    <string name="verse_of_day">ايه اليوم</string>
+    <string name="zekr_of_day">ذكر اليوم</string>
+
+    <!--    more screen-->
+    <string name="send_feedback">أرسل ملاحظاتك إلينا</string>
+    <string name="share_app">مشاركة التطبيق</string>
+    <string name="rate_app">قيم التطبيق</string>
+    <string name="app_versions">إصدارات التطبيق</string>
+    <string name="current_version">الإصدار الحالي</string>
+    <string name="whats_new">ما الجديد</string>
+    <string name="email_optional">البريد الاكتروني (اختياري)</string>
+    <string name="phone_optional">المحمول (اختياري)</string>
+
+
+    <string name="feedback_sent_successfully">تم إرسال الملاحظات بنجاح. شكراً لك!</string>
+    <string name="attach_screenshot">إرفاق لقطة شاشة</string>
+    <string name="remove_attachment">إزالة المرفق</string>
+    <string name="sending">جارٍ الإرسال…</string>
+    <string name="feedback_sent_failed">تعذر إرسال الملاحظات، حاول مرة أخرى.</string>
+    <string name="send">إرسال</string>
+    <string name="share">مشاركة</string>
+    <string name="options">خيارات</string>
+    <string name="rotate_your_phone">قم بتدوير الجهاز من أجل القبلة الصحيحة</string>
+    <string name="enable_location_for_accurate_direction">فعّل الموقع للحصول على اتجاه القبلة بدقة</string>
+    <string name="right_direction_founded">تم الحصول على الإتجاه الصحيح</string>
+    <string name="qibla_compass_calibrating">جاري المعايرة…</string>
+    <string name="qibla_compass_direction">القبلة: %.0f° %s</string>
+    <string name="qibla_compass_heading">الاتجاه: %.0f°</string>
+    <string name="qibla_compass_aligned">متجه بشكل صحيح!</string>
+    <string name="qibla_compass_turn_right">درّ إلى اليمين %.0f°</string>
+    <string name="qibla_compass_turn_left">درّ إلى اليسار %.0f°</string>
+
+    <!--    sebha screen-->
+    <string name="have_you_dhikr_today">هل ذكرت الله اليوم؟</string>
+    <string name="tasbeeh_name">أدخل التسبيح</string>
+    <string name="tasbeeh">تسبيح</string>
+    <string name="sebha_details">تفاصيل السبحة</string>
+
+    <!--    up comming-->
+
+    <!--    calendar screen-->
+    <string name="hijri">التقويم الهجري</string>
+    <string name="gregorian">التقويم الميلادي</string>
+    <string name="convert">تحويل</string>
+
+    <!--    month-->
+    <string name="muharram">محرم</string>
+    <string name="safar">صفر</string>
+    <string name="rabeAwl">ربيع الأول</string>
+    <string name="rabeAkhr">ربيع الأخر</string>
+    <string name="jamadAwl">جماد الاأول</string>
+    <string name="jamadAkhr">جماد الأخر</string>
+    <string name="rajab">رجب</string>
+    <string name="shaban">شعبان</string>
+    <string name="ramadan">رمضان</string>
+    <string name="shawal">شوال</string>
+    <string name="dhuKeada">ذو الحجة</string>
+    <string name="dhuHija">ذو القعدة</string>
+
+    <!--    prayer-->
+    <string name="day">اليوم</string>
+    <string name="imsak">الإمساك</string>
+    <string name="fajr">الفجر</string>
+    <string name="sunrise">الشروق</string>
+    <string name="dhuhr">الظهر</string>
+    <string name="asr">العصر</string>
+    <string name="maghrib">المغرب</string>
+    <string name="isha">العشاء</string>
+    <string name="prayer_times_at">مواعيد الصلاه في %1$s</string>
+    <string-array name="prayers">
+        <item>الإمساك</item>
+        <item>الفجر</item>
+        <item>الشروق</item>
+        <item>الظهر</item>
+        <item>العصر</item>
+        <item>المغرب</item>
+        <item>العشاء</item>
+    </string-array>
+
+    <!--    mosques-->
+    <string name="new_mosques">مساجد اخرى</string>
+    <string name="as_you_have_changed_your_location">حيث انك غيرت مكانك, الآن يمكن لك البحث عن مساجد جديدة</string>
+    <string name="search">بحث</string>
+    <string name="meter">%d متر</string>
+    <string name="mosque">مسجد</string>
+
+    <!--    ramadan-->
+    <string name="duas_of_day">دعاء اليوم</string>
+    <string name="prayer_ramadan_times">أوقات الصلاة شهر رمضان</string>
+    <string name="ramadan_calendar">تقويم رمضان</string>
+    <string name="date">التاريخ</string>
+    <string name="islamic_date">التاريخ الهجري</string>
+    <string name="sehor">السحور</string>
+    <string name="iftar">الإفطار</string>
+    <string name="ramadan_schedule_empty">لا توجد بيانات للإمساكية. تحقق من تحميل أوقات الصلاة، أو حاول لاحقًا.</string>
+    <string name="ramadan_schedule">امساكية  شهر رمضان</string>
+    <string name="ramadan_duas">أدعية رمضان</string>n
+    <string name="share_duas">إليكَ دُعاء إسلامي قوي للتأمل والإلهام</string>
+
+    <!--    quran-->
+    <string name="search_by_surah">اسم السورة</string>
+    <string name="search_by_juz">اسم الجزء</string>
+    <string name="filter_by_surah">السور</string>
+    <string name="filter_by_juz">الأجزاء</string>
+    <string name="search_surah_or_ayah">اسم السورة أو كلمة من آية</string>
+    <string name="search_juz_or_ayah">اسم الجزء أو كلمة من آية</string>
+    <string name="continue_reading">تابع القراءة</string>
+    <string name="khatma_bookmark_badge">الختمة · صفحة %1$s</string>
+    <string name="free_bookmark_badge">قراءة حرة · صفحة %1$s</string>
+    <string name="quran_reading_history">سجل قراءة القرآن</string>
+    <string name="surah_name">اسم السورة</string>
+    <string name="did_you_finish">هل انتهيت من القراءة؟</string>
+    <string name="page_number">صفحة رقم (%d)</string>
+    <string name="finish_reading_message">سيتم وضع علامة بإسم %1$s صفحة رقم (%2$d)</string>
+    <string name="bookmark_details">%1$s صفحة رقم (%2$d)</string>
+    <string name="tafsir_ayah_num">تفسير الآية رقم (%d)</string>
+    <string name="hizbNumber">"حزب رقم"</string>
+    <string name="downloading_in_progress">"جاري تحميل"</string>
+    <string name="cancel_download">"الغاء التحميل"</string>
+    <string name="downloaded_successfully">"تم التحميل بنجاح"</string>
+    <string name="download_cancelled">تم إلغاء التحميل</string>
+    <string name="sorry_this_is_downloaded">"عفوا, تم تحميل"</string>
+    <string name="connect_network_to_play">"غير متصل بالانترنت والملف غير محمل ايضا"</string>
+    <string name="tafsir">التفسير</string>
+    <string-array name="quran_frame">
+        <item>ذهبي</item>
+        <item>أحمر</item>
+        <item>أزرق</item>
+        <item>أخضر</item>
+    </string-array>
+
+    <!--    Tabs-->
+    <string name="read">قراءة</string>
+    <string name="watch">مشاهدة</string>
+    <string name="listen">استمع</string>
+
+    <!--    default tasbeeh-->
+    <string name="tasbeeh_subhanallah">سُبْحَانَ اللَّهِ</string>
+    <string name="tasbeeh_alhamdulillah">الْحَمْدُ لِلَّهِ</string>
+    <string name="tasbeeh_allahu_akbar">اللَّهُ أَكْبَرُ</string>
+    <string name="tasbeeh_tahleel">لَا إِلَهَ إِلَّا اللَّهُ</string>
+    <string name="tasbeeh_fatima">سُبْحَانَ اللَّهِ (33) - الْحَمْدُ لِلَّهِ (33) - اللَّهُ أَكْبَرُ (34)</string>
+    <string name="tasbeeh_heavy_scales">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ</string>
+    <string name="tasbeeh_astaghfirullah">أَسْتَغْفِرُ اللَّهَ</string>
+
+    <!--Array-->
+    <string-array name="weekdays">
+        <item>الأحد</item>
+        <item>الأثنين</item>
+        <item>الثلاثاء</item>
+        <item>الأربعاء</item>
+        <item>الخميس</item>
+        <item>الجمعة</item>
+        <item>السبت</item>
+    </string-array>
+
+    <string-array name="custom_weekdays">
+        <item>حد</item>
+        <item>اثنين</item>
+        <item>ثلاثاء</item>
+        <item>اربع</item>
+        <item>خميس</item>
+        <item>جمعة</item>
+        <item>سبت</item>
+    </string-array>
+
+    <string-array name="custom_months">
+        <item>محرم</item>
+        <item>صفر</item>
+        <item>ربيع الأول</item>
+        <item>ربيع الآخر</item>
+        <item>جماد الأول</item>
+        <item>جماد الآخره</item>
+        <item>رجب</item>
+        <item>شعبان</item>
+        <item>رمضان</item>
+        <item>شوال</item>
+        <item>ذو القعدة</item>
+        <item>ذو الحجة</item>
+    </string-array>
+
+    <!--    dialogue -->
+    <string name="please_give_details_on_the_issue_or_provide_general_feedback">يرجى تقديم التفاصيل حول المشكلة أو تقديم ملاحظات عامة</string>
+    <string name="couldYouRateThisArticle">قيم المقال</string>
+    <string name="soft_update_title">تحديث جديد متاح</string>
+    <string name="soft_update_message">تطبيق إسلامي يقترح تحديث التطبيق إلى أحدث إصدار للحصول على الميزات الجديدة والتحسينات</string>
+    <string name="force_update_title">التحديث مطلوب</string>
+    <string name="force_update_message">لضمان أمان التطبيق ووظائفه، يجب عليك تحديث التطبيق إلى أحدث إصدار</string>
+    <string name="permission_notification_title">صلاحية الإشعارات مطلوبة</string>
+    <string name="permission_notification_body">فعّل الإشعارات للبقاء على اطلاع بآخر المستجدات والتذكيرات.</string>
+    <string name="permission_notification_settings_title">الإشعارات معطلة</string>
+    <string name="permission_notification_settings_body">تم رفض الإشعارات. للحصول على التذكيرات والتحديثات، يرجى تفعيل الإشعارات من إعدادات التطبيق.</string>
+    <string name="permission_alarm_title">صلاحية الإنذار مطلوبة</string>
+    <string name="permission_alarm_body">السماح بالإنذارات الدقيقة لتذكيرات الصلاة والأذكار.</string>
+    <string name="permission_alarm_settings_title">صلاحية الإنذار معطلة</string>
+    <string name="permission_alarm_settings_body">تم رفض صلاحية الإنذار. للحصول على تذكيرات الصلاة والأذكار، يرجى تفعيلها من إعدادات التطبيق.</string>
+    <string name="permission_location_title">صلاحية الموقع مطلوبة</string>
+    <string name="permission_location_body">فعّل خدمة الموقع للحصول على أوقات الصلاة الدقيقة بناءً على موقعك الحالي. استمتع بتوقيتات الصلاة المحددة حسب موقعك عن طريق تفعيل خدمة الموقع الآن.</string>
+    <string name="permission_location_settings_title">الموقع معطل</string>
+    <string name="permission_location_settings_body">تم رفض صلاحية الموقع. للحصول على أوقات الصلاة الدقيقة، يرجى تفعيل الموقع من إعدادات التطبيق.</string>
+    <string name="try_again">حاول مرة أخرى</string>
+    <string name="not_now">ليس الآن</string>
+    <string name="permission_title">يتطلب الصلاحية</string>
+    <string name="permission_body">للأسف, إسلامي لن يعمل دون الصلاحيات لتحديد موقعك لكي تتمكن من معرفة أوقات الصلاة</string>
+    <string name="attention">تنبيه!</string>
+    <string name="would_you_like_to_add_default_tasbeeh">هل تود إضافة التسابيح الافتراضية؟</string>
+    <string name="disable_ads_title">يرجى العلم أن عائد الربح من الإعلانات يساهم في العديد من الصدقات الجارية</string>
+    <string name="download_image">تحميل الصورة</string>
+    <string name="would_you_like_to_download_image">هل تود تحميل هذه الصورة؟</string>
+    <string name="delete_data_title">تأكيد المسح</string>
+    <string name="delete_data_body">هل أنت متأكد أنك تريد مسح جميع البيانات؟ سيتم حذف جميع البيانات التي تم جمعها من المستخدم ولا يمكن استردادها.</string>
+    <string name="feedback_title">نقدر تعليقاتكم!</string>
+    <string name="feedback_body">تعليقاتك تساهم في تطويرنا! قم بمشاركة آرائك الآن وساعدنا على تحسين تجربتك. شكرًا لدعمك!</string>
+
+    <!--    dialogue action button-->
+    <string name="back">رجوع</string>
+    <string name="agree">موافق</string>
+    <string name="no_need">لا ارغب</string>
+    <string name="ok">حسنا</string>
+    <string name="yes">حسنا</string>
+    <string name="no">لا</string>
+    <string name="add">إضافة</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">تجاهل</string>
+    <string name="update">تحديث</string>
+    <string name="exit">خروج</string>
+    <string name="open_app_settings">الذهاب الى الإعدادات</string>
+
+    <!--    notification-->
+    <string name="azkar_notification_title">الأذكار والدعاء في انتظارك</string>
+    <string name="friday_reminder_title">إنه يوم الجمعة!</string>
+    <string name="kahf_reminder_body">لا تنسَ قراءة سورة الكهف اليوم.</string>
+    <string name="notification_sound">صوت التنبيهات</string>
+    <string name="azan_sound">الأذان</string>
+    <string name="bismillah_sound">بسم الله</string>
+    <string name="saly_ala_mohamed_0_sound">صلي على محمد 1</string>
+    <string name="saly_ala_mohamed_1_sound">صلي على محمد 2</string>
+    <string-array name="push_azkar">
+        <!-- Tawheed & Tawakkal (Monotheism & Reliance) -->
+        <item>حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم</item>
+        <item>لا حول ولا قوة إلا بالله العلي العظيم</item>
+        <item>سبحان الله وبحمده سبحان الله العظيم</item>
+
+        <!-- General Needs & Rizq (Sustenance) -->
+        <item>رب إني لما أنزلت إلي من خير فقير</item>
+        <item>اللهم إني أسألك علما نافعا ورزقا طيبا وعملا متقبلا</item>
+        <item>اللهم اكفني بحلالك عن حرامك وأغنني بفضلك عمن سواك</item>
+
+        <!-- Protection & Refuge -->
+        <item>بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم</item>
+        <item>أعوذ بكلمات الله التامات من شر ما خلق</item>
+        <item>اللهم إني أعوذ بك من الهم والحزن وأعوذ بك من العجز والكسل</item>
+        <item>اللهم إني أعوذ بك من زوال نعمتك وتحول عافيتك وفجاءة نقمتك وجميع سخطك</item>
+
+        <!-- Dua for Hereafter & Deen -->
+        <item>ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار</item>
+        <item>اللهم أصلح لي ديني الذي هو عصمة أمري وأصلح لي دنياي التي فيها معاشي</item>
+
+        <!-- Heart & Faith -->
+        <item>يا مقلب القلوب ثبت قلبي على دينك</item>
+        <item>اللهم إني أسألك حبك وحب من يحبك وحب عمل يقربني إلى حبك</item>
+        <item>اللهم زدنا ولا تنقصنا وأكرمنا ولا تهنا وأعطنا ولا تحرمنا</item>
+
+        <!-- Health & Well-being -->
+        <item>اللهم إني أسألك العافية في الدنيا والآخرة</item>
+        <item>اللهم عافني في بدني اللهم عافني في سمعي اللهم عافني في بصري</item>
+
+        <!-- Forgiveness & Mercy -->
+        <item>ربنا لا تؤاخذنا إن نسينا أو أخطأنا</item>
+        <item>اللهم اغفر لي ذنبي ووسع لي في داري وبارك لي في رزقي</item>
+
+        <!-- Family & Children -->
+        <item>رب هب لي من الصالحين</item>
+        <item>ربنا هب لنا من أزواجنا وذرياتنا قرة أعين واجعلنا للمتقين إماما</item>
+
+        <!-- Relief from Distress -->
+        <item>لا إله إلا أنت سبحانك إني كنت من الظالمين</item>
+        <item>اللهم رحمتك أرجو فلا تكلني إلى نفسي طرفة عين وأصلح لي شأني كله</item>
+
+        <!-- Sustenance & Provision -->
+        <item>اللهم بارك لنا في رزقنا وبارك لنا في صحتنا وبارك لنا في عمرنا</item>
+    </string-array>
+
+
+    <!--    Error Message-->
+    <string name="no_Internet">غير متصل بالانترنت</string>
+    <string name="nothing_matched_your_search">لم يتم العثور على نتائج مطابقة لبحثك</string>
+    <string name="enable_location_for_accurate_prayer_time">فعّل خدمة الموقع لأوقات الصلاة الدقيقة</string>
+    <string name="something_went_wrong">هناك خطأ ما</string>
+    <string name="no_words_to_send">لا توجد كلمات للارسال</string>
+    <string name="please_type_tasbeeh">رجاء أكتب التسبيح</string>
+    <string name="only_current_month">عذرا يمكنك معرفة مواقيت الصلاه للشهر الحالي فقط</string>
+    <string name="your_search_is_not_found">لم يتم العثور على بحثك…</string>
+
+    <!--    Success Message-->
+    <string name="switched_to_verses">آيات قرأنية</string>
+    <string name="switched_to_hadiths">أحاديث</string>
+    <string name="thanks_for_your_time">شكرا على وقتك</string>
+    <string name="added">تم الاضاافة</string>
+    <string name="deleted">تم الحذف</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="sorry_we_are_solving_problems_now">نعتذر!, يتم تصحيح الأخطاء حاليا</string>
+    <string name="show_ads">اظهار الاعلانات</string>
+
+    <!-- Quran: khatma, bookmarks, history, search -->
+    <string name="khatma">الختمة</string>
+    <string name="khatma_start_prompt">خطط لختم القرآن وتابع وردك اليومي</string>
+    <string name="khatma_intro">اختر عدد الأيام التي تريد أن تختم فيها القرآن. تُحسب الصفحة مقروءة بعد بقائك عليها ١٠ ثوانٍ.</string>
+    <string name="khatma_choose_duration">مدة الختمة</string>
+    <string name="khatma_start">ابدأ الختمة</string>
+    <string name="khatma_daily_reminder">تذكير يومي</string>
+    <string name="khatma_reminder_custom">وقت آخر</string>
+    <string name="khatma_reminder_time">وقت التذكير</string>
+    <string name="khatma_pages_read">قرأت %1$d من %2$d صفحة</string>
+    <string name="khatma_day_of">اليوم %1$d من %2$d</string>
+    <string name="khatma_done_today">أتممت ورد اليوم</string>
+    <string name="khatma_completed">تمت الختمة، تقبل الله منك</string>
+    <string name="khatma_continue_reading">تابع القراءة</string>
+    <string name="khatma_next_page">التالي: %1$s، صفحة %2$d</string>
+    <string name="khatma_stop">إيقاف الختمة</string>
+    <string name="khatma_stop_confirm_title">إيقاف هذه الختمة؟</string>
+    <string name="khatma_stop_confirm_body">سيتم حذف تقدمك في هذه الختمة.</string>
+    <string name="khatma_start_new">ابدأ ختمة جديدة</string>
+    <string name="khatma_reminder_title">وردك اليومي من القرآن</string>
+    <string name="khatma_setup_title">خطط لختمتك</string>
+    <string name="khatma_card_start_title">ابدأ ختمة</string>
+    <string name="khatma_start_short">ابدأ</string>
+    <string name="khatma_today_portion">ورد اليوم</string>
+    <string name="khatma_pages_range">من صفحة %1$d إلى %2$d</string>
+    <string name="khatma_read_today_of">قرأت اليوم %1$d من %2$d صفحة</string>
+    <string name="khatma_pages_of_total">%1$d / %2$d صفحة</string>
+    <string name="khatma_stat_day">اليوم</string>
+    <string name="khatma_stat_per_day">صفحة يوميًا</string>
+    <string name="khatma_stat_days_left">أيام متبقية</string>
+    <string name="khatma_badge_on_track">في الموعد</string>
+    <string name="khatma_badge_behind">متأخر</string>
+    <string name="khatma_badge_done">أُنجز اليوم</string>
+    <string name="khatma_badge_overdue">تجاوز المدة</string>
+    <string name="khatma_last_7_days">آخر ٧ أيام</string>
+    <string name="khatma_week_chart_desc">الصفحات المقروءة في آخر ٧ أيام</string>
+    <string name="khatma_daily_target_line">الهدف اليومي: %d صفحة</string>
+    <string name="khatma_juz_map">تقدّم الأجزاء</string>
+    <string name="khatma_juz_progress">الجزء %1$d · %2$d من %3$d صفحة</string>
+    <string name="khatma_juz_hint">اضغط على جزء لعرض صفحاته</string>
+    <string name="just_now">الآن</string>
+    <string name="no_history">لا يوجد سجل قراءة بعد</string>
+    <string name="no_history_hint">ستظهر هنا الصفحات التي تقرؤها.</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="clear_history_confirm">حذف سجل القراءة بالكامل؟</string>
+    <string name="add_bookmark">إضافة علامة</string>
+    <string name="remove_bookmark">إزالة العلامة</string>
+    <string name="search_result_location">%1$s · آية %2$d</string>
+    <plurals name="khatma_days">
+        <item quantity="zero">%d يوم</item>
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%d أيام</item>
+        <item quantity="many">%d يومًا</item>
+        <item quantity="other">%d يوم</item>
+    </plurals>
+    <plurals name="khatma_pages_per_day">
+        <item quantity="zero">%d صفحة يوميًا</item>
+        <item quantity="one">صفحة واحدة يوميًا</item>
+        <item quantity="two">صفحتان يوميًا</item>
+        <item quantity="few">%d صفحات يوميًا</item>
+        <item quantity="many">%d صفحة يوميًا</item>
+        <item quantity="other">%d صفحة يوميًا</item>
+    </plurals>
+    <plurals name="khatma_pages_left_today">
+        <item quantity="zero">بقيت %d صفحة اليوم</item>
+        <item quantity="one">بقيت صفحة واحدة اليوم</item>
+        <item quantity="two">بقيت صفحتان اليوم</item>
+        <item quantity="few">بقيت %d صفحات اليوم</item>
+        <item quantity="many">بقيت %d صفحة اليوم</item>
+        <item quantity="other">بقيت %d صفحة اليوم</item>
+    </plurals>
+    <plurals name="khatma_behind">
+        <item quantity="zero">متأخر: %d صفحة لتلحق بالخطة</item>
+        <item quantity="one">متأخر: صفحة واحدة لتلحق بالخطة</item>
+        <item quantity="two">متأخر: صفحتان لتلحق بالخطة</item>
+        <item quantity="few">متأخر: %d صفحات لتلحق بالخطة</item>
+        <item quantity="many">متأخر: %d صفحة لتلحق بالخطة</item>
+        <item quantity="other">متأخر: %d صفحة لتلحق بالخطة</item>
+    </plurals>
+    <plurals name="khatma_overdue">
+        <item quantity="zero">انتهت مدة الخطة: بقيت %d صفحة</item>
+        <item quantity="one">انتهت مدة الخطة: بقيت صفحة واحدة</item>
+        <item quantity="two">انتهت مدة الخطة: بقيت صفحتان</item>
+        <item quantity="few">انتهت مدة الخطة: بقيت %d صفحات</item>
+        <item quantity="many">انتهت مدة الخطة: بقيت %d صفحة</item>
+        <item quantity="other">انتهت مدة الخطة: بقيت %d صفحة</item>
+    </plurals>
+    <plurals name="khatma_reminder_body">
+        <item quantity="zero">بقيت %d صفحة اليوم لتبقى على خطتك</item>
+        <item quantity="one">بقيت صفحة واحدة اليوم لتبقى على خطتك</item>
+        <item quantity="two">بقيت صفحتان اليوم لتبقى على خطتك</item>
+        <item quantity="few">بقيت %d صفحات اليوم لتبقى على خطتك</item>
+        <item quantity="many">بقيت %d صفحة اليوم لتبقى على خطتك</item>
+        <item quantity="other">بقيت %d صفحة اليوم لتبقى على خطتك</item>
+    </plurals>
+    <plurals name="search_results_count">
+        <item quantity="zero">%d نتيجة</item>
+        <item quantity="one">نتيجة واحدة</item>
+        <item quantity="two">نتيجتان</item>
+        <item quantity="few">%d نتائج</item>
+        <item quantity="many">%d نتيجة</item>
+        <item quantity="other">%d نتيجة</item>
+    </plurals>
+</resources>

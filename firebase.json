@@ -28,7 +28,6 @@
     {
       "target": "site",
       "public": "website",
-      "cleanUrls": true,
       "trailingSlash": false,
       "ignore": [
         "firebase.json",
@@ -44,6 +43,16 @@
               "value": "public, max-age=86400"
             }
           ]
+        }
+      ],
+      "rewrites": [
+        {
+          "source": "/privacy",
+          "destination": "/privacy.html"
+        },
+        {
+          "source": "/terms",
+          "destination": "/terms.html"
         }
       ]
     }

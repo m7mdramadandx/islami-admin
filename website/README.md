@@ -6,8 +6,7 @@ Static marketing site for the Islami app (landing page, privacy policy, terms). 
 - `assets/js/config.js`: contact email, store links, social links, privacy "last updated" date.
 - `assets/js/i18n.js`: landing page text in English, Arabic and Urdu (every key must exist in all three).
 - `privacy.html` / `terms.html`: legal text, one `<article data-lang-block="xx">` per language.
-- Screenshots: put PNGs in `assets/img/screens/` and swap the icon inside each `.shot-frame` in `index.html` for an `<img>`.
-- Links can force a language with `?lang=ar` or `?lang=ur` (handy for store listings).
+- Arabic is the default language; links can force one with `?lang=en` or `?lang=ur` (handy for store listings).
 
 ## Preview
 ```sh

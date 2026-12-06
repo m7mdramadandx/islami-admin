@@ -18,12 +18,7 @@
     if (fromUrl && LANGS[fromUrl]) return fromUrl;
     var saved = store("lang");
     if (saved && LANGS[saved]) return saved;
-    var nav = (navigator.languages || [navigator.language || "en"]);
-    for (var i = 0; i < nav.length; i++) {
-      var code = String(nav[i]).slice(0, 2).toLowerCase();
-      if (LANGS[code]) return code;
-    }
-    return "en";
+    return "ar";
   }
 
   /* ---------- Icons ---------- */
@@ -50,7 +45,6 @@
       '<a class="brand" href="/"><img src="/assets/img/logo.svg" alt="" width="36" height="36"><span data-i18n="brand"></span></a>' +
       '<nav class="nav" id="nav">' +
       '<a href="' + href("#features") + '" data-i18n="nav.features"></a>' +
-      '<a href="' + href("#screens") + '" data-i18n="nav.screens"></a>' +
       '<a href="' + href("#faq") + '" data-i18n="nav.faq"></a>' +
       '<a href="' + href("#contact") + '" data-i18n="nav.contact"></a>' +
       '<a href="/privacy" data-i18n="nav.privacy"></a>' +
@@ -146,7 +140,7 @@
   }
 
   function setLang(lang, persist) {
-    current = LANGS[lang] ? lang : "en";
+    current = LANGS[lang] ? lang : "ar";
     if (persist) store("lang", current);
     var root = document.documentElement;
     root.lang = current;

@@ -90,14 +90,12 @@ window.I18N = {
     "hl.theme.d": "Comfortable to read, day or night.",
     "hl.daily.t": "Daily inspiration",
     "hl.daily.d": "A new verse, hadith and dhikr every day.",
-    "charity.t": "We care, and so do you.",
-    "charity.d": "Islami is free. Part of the profit from every ad you see goes to ongoing charity (sadaqah jariyah) that makes a real impact.",
 
 
     "faq.kicker": "FAQ",
     "faq.title": "Frequently asked questions",
     "faq.q1": "Is Islami free?",
-    "faq.a1": "Yes. All features are free. The app is supported by ads, and part of that profit goes to charity.",
+    "faq.a1": "Yes, Islami is 100% free. There are no ads and no subscriptions, and every feature is available to everyone.",
     "faq.q2": "How are prayer times calculated?",
     "faq.a2": "Islami uses your location and recognized astronomical calculation methods to give accurate times for Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha wherever you are.",
     "faq.q3": "Why does the app ask for my location?",
@@ -224,14 +222,12 @@ window.I18N = {
     "hl.theme.d": "قراءة مريحة ليلًا ونهارًا.",
     "hl.daily.t": "إلهام يومي",
     "hl.daily.d": "آية وحديث وذكر جديد كل يوم.",
-    "charity.t": "نحن نهتم، وكذلك أنت.",
-    "charity.d": "إسلامي مجاني. ويساهم جزء من عائد كل إعلان تراه في صدقات جارية تُحدث أثرًا حقيقيًا.",
 
 
     "faq.kicker": "الأسئلة الشائعة",
     "faq.title": "أسئلة متكررة",
     "faq.q1": "هل تطبيق إسلامي مجاني؟",
-    "faq.a1": "نعم، جميع المميزات مجانية. يُدعم التطبيق بالإعلانات، ويذهب جزء من أرباحها إلى الصدقات.",
+    "faq.a1": "نعم، إسلامي مجاني ١٠٠٪، بدون إعلانات وبدون اشتراكات، وجميع المميزات متاحة للجميع.",
     "faq.q2": "كيف تُحسب مواقيت الصلاة؟",
     "faq.a2": "يستخدم إسلامي موقعك وطرق الحساب الفلكية المعتمدة ليعطيك مواقيت دقيقة للفجر والشروق والظهر والعصر والمغرب والعشاء أينما كنت.",
     "faq.q3": "لماذا يطلب التطبيق الوصول إلى موقعي؟",
@@ -358,14 +354,12 @@ window.I18N = {
     "hl.theme.d": "دن ہو یا رات، پڑھنے میں آرام دہ۔",
     "hl.daily.t": "روزانہ کی رہنمائی",
     "hl.daily.d": "ہر دن نئی آیت، حدیث اور ذکر۔",
-    "charity.t": "ہم پرواہ کرتے ہیں، اور آپ بھی۔",
-    "charity.d": "اسلامی مفت ہے۔ آپ کے دیکھے گئے ہر اشتہار کی آمدنی کا ایک حصہ صدقہ جاریہ میں جاتا ہے جو حقیقی فرق لاتا ہے۔",
 
 
     "faq.kicker": "سوالات",
     "faq.title": "اکثر پوچھے جانے والے سوالات",
     "faq.q1": "کیا اسلامی مفت ہے؟",
-    "faq.a1": "جی ہاں، تمام خصوصیات مفت ہیں۔ ایپ اشتہارات سے چلتی ہے اور اس کے منافع کا ایک حصہ صدقہ میں جاتا ہے۔",
+    "faq.a1": "جی ہاں، اسلامی 100٪ مفت ہے۔ نہ کوئی اشتہار ہے نہ کوئی سبسکرپشن، اور تمام خصوصیات سب کے لیے دستیاب ہیں۔",
     "faq.q2": "نماز کے اوقات کیسے معلوم کیے جاتے ہیں؟",
     "faq.a2": "اسلامی آپ کے مقام اور مستند فلکیاتی حساب کے طریقوں سے فجر، طلوع، ظہر، عصر، مغرب اور عشاء کے درست اوقات بتاتا ہے، آپ جہاں بھی ہوں۔",
     "faq.q3": "ایپ میرے مقام تک رسائی کیوں مانگتی ہے؟",

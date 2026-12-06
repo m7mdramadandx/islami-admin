@@ -12,5 +12,5 @@ window.SITE_CONFIG = {
   ],
   // Google Analytics 4 Measurement ID (e.g. "G-XXXXXXXXXX"). Empty disables analytics and the consent banner.
   gaMeasurementId: "G-MLRD45QBWH",
-  privacyLastUpdated: "2026-12-06",
+  privacyLastUpdated: "2026-12-07",
 };

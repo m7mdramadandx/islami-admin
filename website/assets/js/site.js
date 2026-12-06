@@ -80,6 +80,7 @@
       '<a href="/terms" data-i18n="footer.terms"></a>' +
       '<a href="' + href("#contact") + '" data-i18n="footer.contact"></a>' +
       '<a data-play target="_blank" rel="noopener">Google Play</a>' +
+      (CFG.gaMeasurementId ? '<a href="#" id="cookie-settings" data-i18n="footer.cookies"></a>' : "") +
       "</nav>" +
       '<div>© ' + new Date().getFullYear() + ' <span data-i18n="brand"></span>. <span data-i18n="footer.rights"></span></div>' +
       "</div>";
@@ -141,7 +142,7 @@
 
   function setLang(lang, persist) {
     current = LANGS[lang] ? lang : "ar";
-    if (persist) store("lang", current);
+    if (persist) { store("lang", current); track("language_change", { language: current }); }
     var root = document.documentElement;
     root.lang = current;
     root.dir = LANGS[current].dir;
@@ -203,6 +204,62 @@
     paintThemeBtn();
   }
 
+  /* ---------- Analytics (GA4, loaded only after consent) ---------- */
+  var gaLoaded = false;
+  function track(name, params) {
+    if (gaLoaded && window.gtag) window.gtag("event", name, params || {});
+  }
+  function loadAnalytics() {
+    if (gaLoaded || !CFG.gaMeasurementId) return;
+    gaLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", CFG.gaMeasurementId);
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CFG.gaMeasurementId);
+    document.head.appendChild(s);
+  }
+  function showConsentBanner() {
+    if (document.getElementById("consent")) return;
+    var bar = document.createElement("div");
+    bar.id = "consent";
+    bar.className = "consent";
+    bar.setAttribute("role", "dialog");
+    bar.innerHTML =
+      '<p><span data-i18n="consent.text"></span> <a href="/privacy" data-i18n="consent.more"></a></p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="btn btn-ghost" data-consent="denied" data-i18n="consent.decline"></button>' +
+      '<button type="button" class="btn" data-consent="granted" data-i18n="consent.accept"></button>' +
+      "</div>";
+    document.body.appendChild(bar);
+    setLang(current, false);
+    bar.addEventListener("click", function (e) {
+      var choice = e.target.getAttribute("data-consent");
+      if (!choice) return;
+      store("consent", choice);
+      bar.remove();
+      if (choice === "granted") loadAnalytics();
+      // Withdrawing consent after GA has loaded needs a reload to stop it.
+      else if (gaLoaded) location.reload();
+    });
+  }
+  function initAnalytics() {
+    if (!CFG.gaMeasurementId) return;
+    var consent = store("consent");
+    if (consent === "granted") loadAnalytics();
+    else if (consent !== "denied") showConsentBanner();
+    var link = document.getElementById("cookie-settings");
+    if (link) link.addEventListener("click", function (e) { e.preventDefault(); showConsentBanner(); });
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a");
+      if (!a) return;
+      if (a.hasAttribute("data-play")) track("store_click", { store: "google_play" });
+      else if (a.hasAttribute("data-email")) track("contact_click", { method: "email" });
+    });
+  }
+
   /* ---------- Phone mockup countdown ---------- */
   function startCountdown() {
     var el = document.getElementById("mock-count");
@@ -229,5 +286,6 @@
   setLang(initialLang(), false);
   paintThemeBtn();
   startCountdown();
+  initAnalytics();
   if (window.matchMedia) matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paintThemeBtn);
 })();

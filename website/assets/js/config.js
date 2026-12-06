@@ -10,5 +10,7 @@ window.SITE_CONFIG = {
     { name: "Instagram", url: "" },
     { name: "X", url: "" },
   ],
+  // Google Analytics 4 Measurement ID (e.g. "G-XXXXXXXXXX"). Empty disables analytics and the consent banner.
+  gaMeasurementId: "",
   privacyLastUpdated: "2026-12-06",
 };

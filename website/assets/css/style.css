@@ -263,6 +263,18 @@ section { padding-block: 80px; }
 .cta p { color: rgba(255, 255, 255, .8); }
 .cta .store-row { justify-content: center; }
 
+/* Consent banner */
+.consent {
+  position: fixed; z-index: 60; inset-inline: 16px; bottom: 16px; max-width: 720px; margin-inline: auto;
+  display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 16px;
+  padding: 16px 20px; box-shadow: var(--shadow); font-size: .95rem;
+}
+.consent p { margin: 0; flex: 1 1 280px; }
+.consent-actions { display: flex; gap: 8px; }
+.consent .btn { padding: 8px 20px; }
+:root .btn.btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+
 /* Footer */
 .site-footer { background: var(--surface-variant); padding-block: 40px; font-size: .95rem; color: var(--text-muted); }
 .site-footer .container { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }

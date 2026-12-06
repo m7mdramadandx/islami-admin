@@ -1,5 +1,17 @@
 {
   "projects": {
     "default": "islami-ecc03"
+  },
+  "targets": {
+    "islami-ecc03": {
+      "hosting": {
+        "admin": [
+          "islami-ecc03"
+        ],
+        "site": [
+          "islami-app"
+        ]
+      }
+    }
   }
 }

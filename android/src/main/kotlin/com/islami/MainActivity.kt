@@ -11,7 +11,9 @@ import org.koin.core.context.startKoin
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        
+        // Before Koin/App touch Firestore, so the first requests already carry a token
+        installAppCheck()
+
         // Start Koin if not already started
         try {
             startKoin {

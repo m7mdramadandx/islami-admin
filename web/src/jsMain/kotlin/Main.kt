@@ -14,7 +14,7 @@ fun main() {
         modules(initializeKoinModules())
     }
 
-    ComposeViewport(document.body!!) {
+    ComposeViewport(document.getElementById("app")!!) {
         App()
     }
 }

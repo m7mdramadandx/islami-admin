@@ -3,6 +3,9 @@ const admin = require("firebase-admin");
 
 admin.initializeApp();
 
+// Accounts that sign in to islami-admin. Keep in sync with firestore.rules and storage.rules.
+const ADMIN_EMAILS = ["mhmdrmdandx@gmail.com"];
+
 /**
  * Callable: sendFcmNotification
  *
@@ -40,6 +43,14 @@ function normalizeCallableData(data) {
  * A callable Cloud Function to send FCM notifications.
  */
 exports.sendFcmNotification = functions.https.onCall(async (data, context) => {
+  const email = context.auth && context.auth.token.email;
+  if (!email || !ADMIN_EMAILS.includes(email)) {
+    throw new functions.https.HttpsError(
+        "permission-denied",
+        "Only admin accounts can send notifications.",
+    );
+  }
+
   const input = normalizeCallableData(data);
   if (!input || typeof input !== "object") {
     throw new functions.https.HttpsError(

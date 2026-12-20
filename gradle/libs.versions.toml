@@ -10,6 +10,8 @@ kotlinx-serialization = "1.12.0"
 koin = "4.2.2"
 ktor = "3.6.0"
 gitlive-firebase = "2.7.0"
+# Same BOM GitLive pulls in, so App Check matches the other Firebase libs
+firebase-bom = "34.18.0"
 
 androidx-activity = "1.13.0"
 androidx-core = "1.19.1"
@@ -50,6 +52,9 @@ gitlive-firebase-firestore = { module = "dev.gitlive:firebase-firestore", versio
 gitlive-firebase-storage = { module = "dev.gitlive:firebase-storage", version.ref = "gitlive-firebase" }
 gitlive-firebase-functions = { module = "dev.gitlive:firebase-functions", version.ref = "gitlive-firebase" }
 gitlive-firebase-crashlytics = { module = "dev.gitlive:firebase-crashlytics", version.ref = "gitlive-firebase" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
+firebase-appcheck-playintegrity = { module = "com.google.firebase:firebase-appcheck-playintegrity" }
+firebase-appcheck-debug = { module = "com.google.firebase:firebase-appcheck-debug" }
 
 # Compose Multiplatform
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose-multiplatform" }

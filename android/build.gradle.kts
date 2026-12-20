@@ -54,5 +54,9 @@ dependencies {
     implementation(libs.koin.android)
     implementation(libs.koin.core)
 
+    implementation(platform(libs.firebase.bom))
+    releaseImplementation(libs.firebase.appcheck.playintegrity)
+    debugImplementation(libs.firebase.appcheck.debug)
+
     testImplementation(kotlin("test"))
 }

@@ -1,8 +1,8 @@
 package com.islami.presentation.content
 
-import com.islami.core.error.Result
-import com.islami.core.state.StateHolder
-import com.islami.core.time.currentTimeMillis
+import com.islami.common.core.error.Result
+import com.islami.common.core.state.StateHolder
+import com.islami.common.core.time.currentTimeMillis
 import com.islami.data.local.ContentDraft
 import com.islami.data.local.ContentDraftStore
 import com.islami.domain.content.changesFrom

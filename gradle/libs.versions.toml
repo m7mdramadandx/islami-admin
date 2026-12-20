@@ -8,6 +8,7 @@ compose-material-icons = "1.7.3"
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.12.0"
 koin = "4.2.2"
+islami-common = "0.1.0"
 ktor = "3.6.0"
 gitlive-firebase = "2.7.0"
 # Same BOM GitLive pulls in, so App Check matches the other Firebase libs
@@ -32,6 +33,8 @@ kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-t
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 
 # DI - Koin
+islami-common-core = { module = "com.islami:common-core", version.ref = "islami-common" }
+islami-common-ui = { module = "com.islami:common-ui", version.ref = "islami-common" }
 koin-core = { module = "io.insert-koin:koin-core", version.ref = "koin" }
 koin-android = { module = "io.insert-koin:koin-android", version.ref = "koin" }
 koin-compose = { module = "io.insert-koin:koin-compose", version.ref = "koin" }

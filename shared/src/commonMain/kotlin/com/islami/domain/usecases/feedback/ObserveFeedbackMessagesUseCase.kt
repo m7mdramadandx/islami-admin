@@ -1,8 +1,8 @@
 package com.islami.domain.usecases.feedback
 
-import com.islami.core.error.Result
-import com.islami.core.usecase.FlowUseCase
-import com.islami.core.usecase.NoParams
+import com.islami.common.core.error.Result
+import com.islami.common.core.usecase.FlowUseCase
+import com.islami.common.core.usecase.NoParams
 import com.islami.domain.entities.FeedbackMessage
 import com.islami.domain.repositories.FeedbackRepository
 import kotlinx.coroutines.flow.Flow

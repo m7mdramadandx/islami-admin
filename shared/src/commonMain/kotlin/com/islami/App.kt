@@ -25,7 +25,7 @@ import com.islami.presentation.notifications.NotificationScreen
 import com.islami.presentation.ramadan.RamadanScreen
 import com.islami.presentation.release.AppReleaseScreen
 import com.islami.presentation.stories.StoriesScreen
-import com.islami.presentation.theme.IslamiTheme
+import com.islami.common.ui.theme.IslamiTheme
 import org.koin.compose.koinInject
 
 @Composable

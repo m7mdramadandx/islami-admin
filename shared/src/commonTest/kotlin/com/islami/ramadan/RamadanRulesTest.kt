@@ -1,6 +1,6 @@
 package com.islami.ramadan
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.RamadanDay
 import com.islami.domain.ramadan.changedFrom
 import com.islami.domain.ramadan.ramadanDayName

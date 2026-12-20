@@ -1,7 +1,7 @@
 package com.islami.data.repository
 
-import com.islami.core.error.Result
-import com.islami.core.time.currentTimeMillis
+import com.islami.common.core.error.Result
+import com.islami.common.core.time.currentTimeMillis
 import com.islami.data.remote.firebase.FirebaseStorageClient
 import com.islami.domain.entities.Story
 import com.islami.domain.entities.StoryConflictException

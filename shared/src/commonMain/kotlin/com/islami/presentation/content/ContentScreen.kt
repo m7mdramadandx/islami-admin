@@ -16,7 +16,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.islami.core.time.currentTimeMillis
+import com.islami.common.core.time.currentTimeMillis
 import com.islami.domain.entities.ContentKind
 import com.islami.presentation.navigation.Navigator
 import org.koin.compose.koinInject

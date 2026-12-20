@@ -28,3 +28,7 @@ include(":shared")
 // Platform-specific modules
 include(":android")
 include(":web")
+
+// Shared Islami library (common-core, common-ui). Local source while developing; the
+// com.islami:common-* dependencies resolve to these projects instead of GitHub Packages.
+includeBuild("../islami-common")

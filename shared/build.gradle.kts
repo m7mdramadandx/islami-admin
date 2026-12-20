@@ -26,6 +26,9 @@ kotlin {
             implementation(libs.kotlinx.coroutines.core)
             implementation(libs.kotlinx.serialization.json)
 
+            implementation(libs.islami.common.core)
+            implementation(libs.islami.common.ui)
+
             implementation(libs.koin.core)
             implementation(libs.koin.compose)
 

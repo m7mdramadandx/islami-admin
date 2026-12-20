@@ -1,7 +1,7 @@
 package com.islami.presentation.auth
 
-import com.islami.core.error.Result
-import com.islami.core.state.StateHolder
+import com.islami.common.core.error.Result
+import com.islami.common.core.state.StateHolder
 import com.islami.domain.usecases.auth.LoginParams
 import com.islami.domain.usecases.auth.LoginUseCase
 import kotlinx.coroutines.CoroutineScope

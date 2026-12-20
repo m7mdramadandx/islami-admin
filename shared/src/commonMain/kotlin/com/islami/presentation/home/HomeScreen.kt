@@ -49,15 +49,15 @@ import com.islami.domain.entities.ContentKind
 import com.islami.presentation.components.StarPattern
 import com.islami.presentation.navigation.Navigator
 import com.islami.presentation.navigation.Screen
-import com.islami.presentation.theme.IslamiBrand
-import islami_kmp.shared.generated.resources.Res
-import islami_kmp.shared.generated.resources.ic_app
-import islami_kmp.shared.generated.resources.ic_dua_hands
-import islami_kmp.shared.generated.resources.ic_half_moon
-import islami_kmp.shared.generated.resources.ic_mail
-import islami_kmp.shared.generated.resources.ic_notification_bell
-import islami_kmp.shared.generated.resources.ic_settings
-import islami_kmp.shared.generated.resources.ic_stories
+import com.islami.common.ui.theme.IslamiTheme
+import com.islami.common.ui.resources.Res
+import com.islami.common.ui.resources.ic_app
+import com.islami.common.ui.resources.ic_dua_hands
+import com.islami.common.ui.resources.ic_half_moon
+import com.islami.common.ui.resources.ic_mail
+import com.islami.common.ui.resources.ic_notification_bell
+import com.islami.common.ui.resources.ic_settings
+import com.islami.common.ui.resources.ic_stories
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.koinInject
@@ -182,9 +182,9 @@ fun HomeScreen(
 
 @Composable
 private fun Header(email: String?, onLogout: () -> Unit) {
-    Box(modifier = Modifier.fillMaxWidth().background(IslamiBrand.Forest)) {
+    Box(modifier = Modifier.fillMaxWidth().background(IslamiTheme.colors.secondary)) {
         StarPattern(
-            color = IslamiBrand.Gold.copy(alpha = 0.07f),
+            color = IslamiTheme.colors.accent.copy(alpha = 0.07f),
             spacing = 80.dp,
             modifier = Modifier.matchParentSize()
         )
@@ -206,14 +206,14 @@ private fun Header(email: String?, onLogout: () -> Unit) {
                     "Islami Admin",
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.SemiBold,
-                    color = IslamiBrand.OnForest,
+                    color = IslamiTheme.colors.whiteSolid,
                     modifier = Modifier.weight(1f)
                 )
                 if (email != null) {
                     Text(
                         email,
                         style = MaterialTheme.typography.bodyMedium,
-                        color = IslamiBrand.OnForest.copy(alpha = 0.7f),
+                        color = IslamiTheme.colors.whiteSolid.copy(alpha = 0.7f),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.widthIn(max = 240.dp)
@@ -221,7 +221,7 @@ private fun Header(email: String?, onLogout: () -> Unit) {
                 }
                 TextButton(
                     onClick = onLogout,
-                    colors = ButtonDefaults.textButtonColors(contentColor = IslamiBrand.OnForest)
+                    colors = ButtonDefaults.textButtonColors(contentColor = IslamiTheme.colors.whiteSolid)
                 ) {
                     Icon(
                         Icons.AutoMirrored.Filled.ExitToApp,
@@ -236,13 +236,13 @@ private fun Header(email: String?, onLogout: () -> Unit) {
             Text(
                 "السلام عليكم",
                 style = MaterialTheme.typography.titleLarge,
-                color = IslamiBrand.Gold
+                color = IslamiTheme.colors.accent
             )
             Spacer(Modifier.height(4.dp))
             Text(
                 "What would you like to manage today?",
                 style = MaterialTheme.typography.headlineSmall,
-                color = IslamiBrand.OnForest
+                color = IslamiTheme.colors.whiteSolid
             )
         }
     }

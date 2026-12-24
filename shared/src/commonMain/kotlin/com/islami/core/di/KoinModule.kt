@@ -1,5 +1,9 @@
 package com.islami.core.di
 
+import com.islami.common.firebase.FirebaseFirestoreClient
+import com.islami.common.firebase.FirebaseFirestoreClientImpl
+import com.islami.common.firebase.FirebaseStorageClient
+import com.islami.common.firebase.FirebaseStorageClientImpl
 import com.islami.data.local.ContentDraftStore
 import com.islami.data.remote.RemoteImageLoader
 import com.islami.data.remote.firebase.*

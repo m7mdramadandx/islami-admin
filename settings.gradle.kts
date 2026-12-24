@@ -37,7 +37,7 @@ include(":shared")
 // Platform-specific modules
 include(":web")
 
-// Shared Islami library (common-core, common-ui). With the repo checked out next to this one,
+// Shared Islami library (common-core, common-ui, common-firebase). With the repo checked out next to this one,
 // com.islami:common-* builds from that source; otherwise it comes from GitHub Packages.
 if (file("../islami-common").exists()) {
     includeBuild("../islami-common")

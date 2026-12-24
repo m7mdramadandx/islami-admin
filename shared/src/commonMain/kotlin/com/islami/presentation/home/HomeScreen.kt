@@ -333,7 +333,7 @@ private fun FeatureCard(feature: Feature, modifier: Modifier, onClick: () -> Uni
                     modifier = Modifier.size(28.dp),
                     painter = painterResource(feature.icon),
                     contentDescription = null,
-                    colorFilter = ColorFilter.tint(colors.secondary)
+                    colorFilter = ColorFilter.tint(IslamiTheme.colors.title)
                 )
             }
             Spacer(Modifier.width(16.dp))

@@ -8,7 +8,7 @@ enum class FeedbackSort(val label: String) {
     APP_VERSION("App version")
 }
 
-/** Case-insensitive search across every visible field, then [sort]. */
+/** Case-insensitive search across every visible field, then [sort]. Unreadable dates go last. */
 fun List<FeedbackMessage>.filterAndSort(query: String, sort: FeedbackSort): List<FeedbackMessage> {
     val term = query.trim()
     val matches = if (term.isEmpty()) this else filter { message ->
@@ -16,20 +16,21 @@ fun List<FeedbackMessage>.filterAndSort(query: String, sort: FeedbackSort): List
             .any { it.contains(term, ignoreCase = true) }
     }
     return when (sort) {
-        FeedbackSort.NEWEST -> matches.sortedWith(dateOrder.reversed())
-        FeedbackSort.OLDEST -> matches.sortedWith(dateOrder)
-        FeedbackSort.APP_VERSION -> matches.sortedWith(versionOrder.reversed().then(dateOrder.reversed()))
+        FeedbackSort.NEWEST -> matches.sortedByDescending { it.dayOrNull() ?: Int.MIN_VALUE }
+        FeedbackSort.OLDEST -> matches.sortedBy { it.dayOrNull() ?: Int.MAX_VALUE }
+        FeedbackSort.APP_VERSION -> matches.sortedWith(
+            versionOrder.reversed().thenByDescending { it.dayOrNull() ?: Int.MIN_VALUE }
+        )
     }
 }
 
-/**
- * `date` is stored as a string. Epoch-millis strings compare numerically; anything else
- * compares as text, which matches the Flutter admin's Firestore `orderBy("date")`.
- */
-private val dateOrder = Comparator<FeedbackMessage> { a, b ->
-    val aMillis = a.date.toLongOrNull()
-    val bMillis = b.date.toLongOrNull()
-    if (aMillis != null && bMillis != null) aMillis.compareTo(bMillis) else a.date.compareTo(b.date)
+/** The app sends `date` as "d/M/yyyy" text; as yyyymmdd it sorts by day. Null if it isn't a date. */
+private fun FeedbackMessage.dayOrNull(): Int? {
+    val parts = date.trim().split('/').map { it.toIntOrNull() ?: return null }
+    if (parts.size != 3) return null
+    val (day, month, year) = parts
+    if (day !in 1..31 || month !in 1..12 || year !in 1..9999) return null
+    return year * 10_000 + month * 100 + day
 }
 
 /** Compares "1.10.2" > "1.9.0" by numeric parts; blank versions sort lowest. */

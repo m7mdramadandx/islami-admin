@@ -12,18 +12,15 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            // These also bring in coroutines, serialization, Compose and Material icons
+            // These also bring in coroutines, serialization, Compose, Material icons, Ktor, Firestore and Storage
             implementation(libs.islami.common.core)
             implementation(libs.islami.common.ui)
+            implementation(libs.islami.common.firebase)
 
             implementation(libs.koin.core)
             implementation(libs.koin.compose)
 
-            implementation(libs.ktor.client.core)
-
             implementation(libs.gitlive.firebase.auth)
-            implementation(libs.gitlive.firebase.firestore)
-            implementation(libs.gitlive.firebase.storage)
             implementation(libs.gitlive.firebase.functions)
         }
 
@@ -31,10 +28,6 @@ kotlin {
             implementation(kotlin("test"))
             implementation(libs.kotlinx.coroutines.test)
             implementation(libs.koin.test)
-        }
-
-        jsMain.dependencies {
-            implementation(libs.ktor.client.js)
         }
     }
 }

@@ -1,8 +1,12 @@
 package com.islami.data.repository
 
 import com.islami.common.core.error.Result
+import com.islami.common.core.error.orNull
+import com.islami.common.core.error.orThrow
+import com.islami.common.core.error.resultOf
+import com.islami.common.firebase.FirebasePaths
+import com.islami.common.firebase.FirebaseStorageClient
 import com.islami.data.content.ContentCodec
-import com.islami.data.remote.firebase.FirebaseStorageClient
 import com.islami.domain.entities.ContentBackup
 import com.islami.domain.entities.ContentConflictException
 import com.islami.domain.entities.ContentDocument
@@ -24,7 +28,7 @@ class ContentRepositoryImpl(
     private val firestore: FirebaseFirestore
 ) : ContentRepository {
 
-    override suspend fun load(kind: ContentKind): Result<ContentSnapshot> = attempt {
+    override suspend fun load(kind: ContentKind): Result<ContentSnapshot> = resultOf {
         val raw = storage.download(kind.storagePath).orThrow().decodeToString()
         ContentSnapshot(
             document = ContentCodec.decode(kind, raw),
@@ -39,7 +43,7 @@ class ContentRepositoryImpl(
         document: ContentDocument,
         base: ContentSnapshot,
         overwrite: Boolean
-    ): Result<ContentSnapshot> = attempt {
+    ): Result<ContentSnapshot> = resultOf {
         if (!overwrite && base.md5Hash != null) {
             val live = storage.md5Hash(kind.storagePath).orThrow()
             if (live != base.md5Hash) throw ContentConflictException()
@@ -69,15 +73,15 @@ class ContentRepositoryImpl(
         uploaded.copy(version = version)
     }
 
-    override suspend fun bumpVersion(kind: ContentKind): Result<Int> = attempt { incrementVersion(kind) }
+    override suspend fun bumpVersion(kind: ContentKind): Result<Int> = resultOf { incrementVersion(kind) }
 
-    override suspend fun listBackups(kind: ContentKind): Result<List<ContentBackup>> = attempt {
+    override suspend fun listBackups(kind: ContentKind): Result<List<ContentBackup>> = resultOf {
         storage.list(kind.backupFolder).orThrow()
             .map { path -> ContentBackup(path = path, label = backupLabel(path)) }
             .sortedByDescending { it.path }
     }
 
-    override suspend fun loadBackup(kind: ContentKind, backup: ContentBackup): Result<ContentDocument> = attempt {
+    override suspend fun loadBackup(kind: ContentKind, backup: ContentBackup): Result<ContentDocument> = resultOf {
         ContentCodec.decode(kind, storage.download(backup.path).orThrow().decodeToString())
     }
 
@@ -96,7 +100,7 @@ class ContentRepositoryImpl(
         return next
     }
 
-    private fun versionDocument() = firestore.collection(VERSION_COLLECTION).document(VERSION_DOCUMENT)
+    private fun versionDocument() = firestore.document(FirebasePaths.VERSION_DOCUMENT)
 
     /** e.g. `json/backups/azkar/2026-11-04T09-30-12Z.json`; names sort chronologically. */
     private fun backupPath(kind: ContentKind): String {
@@ -110,25 +114,7 @@ class ContentRepositoryImpl(
         return "$date ${time.replace('-', ':')} UTC".trim()
     }
 
-    private fun <T> Result<T>.orThrow(): T = when (this) {
-        is Result.Success -> data
-        is Result.Error -> throw exception
-        is Result.Loading -> error("Unexpected loading result")
-    }
-
-    private fun <T> Result<T>.orNull(): T? = (this as? Result.Success)?.data
-
-    private inline fun <T> attempt(block: () -> T): Result<T> = try {
-        Result.Success(block())
-    } catch (e: CancellationException) {
-        throw e
-    } catch (e: Exception) {
-        Result.Error(e)
-    }
-
     private companion object {
         const val JSON = "application/json"
-        const val VERSION_COLLECTION = "root"
-        const val VERSION_DOCUMENT = "version"
     }
 }

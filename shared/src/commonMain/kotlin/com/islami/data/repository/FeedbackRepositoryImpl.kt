@@ -1,6 +1,7 @@
 package com.islami.data.repository
 
 import com.islami.common.core.error.Result
+import com.islami.common.firebase.FirebasePaths
 import com.islami.domain.entities.FeedbackMessage
 import com.islami.domain.repositories.FeedbackRepository
 import dev.gitlive.firebase.firestore.CollectionReference
@@ -18,7 +19,7 @@ class FeedbackRepositoryImpl(
 ) : FeedbackRepository {
 
     private val messages: CollectionReference
-        get() = firestore.collection("root").document("feedback").collection("messages")
+        get() = firestore.collection(FirebasePaths.FEEDBACK_MESSAGES)
 
     override fun observeFeedbackMessages(): Flow<Result<List<FeedbackMessage>>> =
         messages.snapshots

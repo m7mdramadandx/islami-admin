@@ -3,6 +3,7 @@ kotlin = "2.4.21"
 compose-multiplatform = "1.12.2"
 
 kotlinx-coroutines = "1.11.0"
+# Tests only; keep the same as in islami-common
 koin = "4.2.2"
 islami-common = "0.2.0"
 # Keep the same as in islami-common
@@ -12,12 +13,12 @@ gitlive-firebase = "2.8.0"
 # Kotlin
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinx-coroutines" }
 
-# DI - Koin
+# Shared Islami library
 islami-common-core = { module = "com.islami:common-core", version.ref = "islami-common" }
 islami-common-ui = { module = "com.islami:common-ui", version.ref = "islami-common" }
 islami-common-firebase = { module = "com.islami:common-firebase", version.ref = "islami-common" }
-koin-core = { module = "io.insert-koin:koin-core", version.ref = "koin" }
-koin-compose = { module = "io.insert-koin:koin-compose", version.ref = "koin" }
+
+# DI - Koin
 koin-test = { module = "io.insert-koin:koin-test", version.ref = "koin" }
 
 # Firebase - GitLive KMP wrappers

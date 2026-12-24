@@ -1,7 +1,7 @@
 package com.islami.data.remote.firebase
 
 import com.islami.core.error.AuthException
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.User
 import dev.gitlive.firebase.auth.FirebaseAuth
 import dev.gitlive.firebase.auth.FirebaseAuthInvalidCredentialsException

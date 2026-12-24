@@ -1,6 +1,6 @@
 package com.islami.domain.repositories
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.*
 import com.islami.domain.images.ImageType
 import kotlinx.coroutines.flow.Flow

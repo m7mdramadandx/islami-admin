@@ -1,6 +1,6 @@
 package com.islami.images
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.ImageFolder
 import com.islami.domain.entities.StorageImage
 import com.islami.domain.images.ImageType

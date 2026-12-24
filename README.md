@@ -1,7 +1,7 @@
 # Islami Admin
 
 Admin dashboard for the Islami mobile app, built with Kotlin Multiplatform and Compose Multiplatform.
-It runs on the web and Android and works directly against the app's Firebase project (`islami-ecc03`).
+It runs on the web and works directly against the app's Firebase project (`islami-ecc03`).
 
 ## Features
 
@@ -18,7 +18,6 @@ It runs on the web and Android and works directly against the app's Firebase pro
 
 - `shared/`: all app code (domain, data, Compose UI), shared by every platform.
 - `web/`: browser entry point (Kotlin/JS).
-- `android/`: Android entry point.
 - `functions/`: Firebase Cloud Functions.
 - `cors.json`: Storage bucket CORS config; the web app needs it to download the JSON files.
 
@@ -27,9 +26,6 @@ It runs on the web and Android and works directly against the app's Firebase pro
 ```sh
 # Web, at http://localhost:8080 (the port is fixed so the saved login survives restarts)
 ./gradlew :web:jsBrowserDevelopmentRun
-
-# Android
-./gradlew :android:installDebug
 
 # Tests (the Compose check otherwise blocks plain JS logic tests)
 ./gradlew :shared:jsBrowserTest -x checkComposeUiTestConfigurationForJs

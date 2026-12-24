@@ -1,6 +1,6 @@
 package com.islami.data.repository
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.FeedbackMessage
 import com.islami.domain.repositories.FeedbackRepository
 import dev.gitlive.firebase.firestore.CollectionReference

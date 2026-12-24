@@ -1,6 +1,6 @@
 package com.islami.data.repository
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.RamadanConflictException
 import com.islami.domain.entities.RamadanDay
 import com.islami.domain.repositories.RamadanRepository

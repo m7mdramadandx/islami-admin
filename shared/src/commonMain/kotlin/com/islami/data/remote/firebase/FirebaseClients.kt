@@ -1,6 +1,6 @@
 package com.islami.data.remote.firebase
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.domain.entities.User
 import kotlinx.coroutines.flow.Flow
 import kotlinx.serialization.KSerializer

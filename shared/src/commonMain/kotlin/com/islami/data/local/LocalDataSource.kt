@@ -1,6 +1,6 @@
 package com.islami.data.local
 
-/** Small key-value store on this device (DataStore on Android, localStorage on the web). */
+/** Small key-value store on this device (localStorage). */
 interface LocalDataSource {
     suspend fun saveString(key: String, value: String)
 

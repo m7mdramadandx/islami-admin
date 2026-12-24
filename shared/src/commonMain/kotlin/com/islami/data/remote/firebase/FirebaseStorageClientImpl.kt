@@ -1,6 +1,6 @@
 package com.islami.data.remote.firebase
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import dev.gitlive.firebase.storage.Data
 import dev.gitlive.firebase.storage.FirebaseStorage
 import dev.gitlive.firebase.storage.FirebaseStorageMetadata

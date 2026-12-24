@@ -1,8 +1,8 @@
 package com.islami.presentation.home
 
-import com.islami.core.error.Result
-import com.islami.core.state.StateHolder
-import com.islami.core.usecase.NoParams
+import com.islami.common.core.error.Result
+import com.islami.common.core.state.StateHolder
+import com.islami.common.core.usecase.NoParams
 import com.islami.domain.entities.AppReleaseSnapshot
 import com.islami.domain.usecases.release.LoadAppReleaseUseCase
 import kotlinx.coroutines.CoroutineScope

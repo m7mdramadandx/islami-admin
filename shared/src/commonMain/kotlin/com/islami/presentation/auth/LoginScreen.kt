@@ -26,11 +26,11 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import islami_kmp.shared.generated.resources.Res
-import islami_kmp.shared.generated.resources.ic_app
+import com.islami.common.ui.resources.Res
+import com.islami.common.ui.resources.ic_app
 import org.jetbrains.compose.resources.painterResource
 import com.islami.presentation.components.StarPattern
-import com.islami.presentation.theme.IslamiBrand
+import com.islami.common.ui.theme.IslamiTheme
 import org.koin.compose.koinInject
 
 /** Above this width the brand panel sits beside the form instead of above it. */
@@ -73,9 +73,9 @@ fun LoginScreen(
 
 @Composable
 private fun BrandPanel(compact: Boolean, modifier: Modifier) {
-    Box(modifier = modifier.background(IslamiBrand.Forest), contentAlignment = Alignment.Center) {
+    Box(modifier = modifier.background(IslamiTheme.colors.secondary), contentAlignment = Alignment.Center) {
         StarPattern(
-            color = IslamiBrand.Gold.copy(alpha = 0.08f),
+            color = IslamiTheme.colors.accent.copy(alpha = 0.08f),
             spacing = if (compact) 72.dp else 96.dp,
             modifier = Modifier.matchParentSize()
         )
@@ -87,7 +87,7 @@ private fun BrandPanel(compact: Boolean, modifier: Modifier) {
                 modifier = Modifier
                     .size(if (compact) 88.dp else 132.dp)
                     .clip(CircleShape)
-                    .background(IslamiBrand.OnForest.copy(alpha = 0.06f))
+                    .background(IslamiTheme.colors.whiteSolid.copy(alpha = 0.06f))
                     .padding(if (compact) 12.dp else 18.dp),
                 contentAlignment = Alignment.Center
             ) {
@@ -98,20 +98,20 @@ private fun BrandPanel(compact: Boolean, modifier: Modifier) {
                 "Islami Admin",
                 style = if (compact) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.displaySmall,
                 fontWeight = FontWeight.SemiBold,
-                color = IslamiBrand.OnForest
+                color = IslamiTheme.colors.whiteSolid
             )
             Spacer(Modifier.height(6.dp))
             Text(
                 "لوحة تحكم إسلامي",
                 style = if (compact) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge,
-                color = IslamiBrand.Gold
+                color = IslamiTheme.colors.accent
             )
             if (!compact) {
                 Spacer(Modifier.height(20.dp))
                 Text(
                     "Manage azkar, duas, notifications and app releases for the Islami app.",
                     style = MaterialTheme.typography.bodyLarge,
-                    color = IslamiBrand.OnForest.copy(alpha = 0.72f),
+                    color = IslamiTheme.colors.whiteSolid.copy(alpha = 0.72f),
                     textAlign = TextAlign.Center,
                     modifier = Modifier.widthIn(max = 360.dp)
                 )

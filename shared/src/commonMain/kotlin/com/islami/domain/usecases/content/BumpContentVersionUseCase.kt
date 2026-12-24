@@ -1,7 +1,7 @@
 package com.islami.domain.usecases.content
 
-import com.islami.core.error.Result
-import com.islami.core.usecase.UseCase
+import com.islami.common.core.error.Result
+import com.islami.common.core.usecase.UseCase
 import com.islami.domain.entities.ContentKind
 import com.islami.domain.repositories.ContentRepository
 

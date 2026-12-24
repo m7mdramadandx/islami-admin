@@ -1,6 +1,6 @@
 package com.islami.domain.entities
 
-import com.islami.core.time.currentTimeMillis
+import com.islami.common.core.time.currentTimeMillis
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 

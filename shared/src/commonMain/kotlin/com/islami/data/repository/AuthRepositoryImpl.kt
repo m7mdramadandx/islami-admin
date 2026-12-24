@@ -1,6 +1,6 @@
 package com.islami.data.repository
 
-import com.islami.core.error.Result
+import com.islami.common.core.error.Result
 import com.islami.data.remote.firebase.FirebaseAuthClient
 import com.islami.domain.entities.User
 import com.islami.domain.repositories.AuthRepository

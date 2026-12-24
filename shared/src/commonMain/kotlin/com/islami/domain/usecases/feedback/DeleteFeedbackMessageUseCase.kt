@@ -1,7 +1,7 @@
 package com.islami.domain.usecases.feedback
 
-import com.islami.core.error.Result
-import com.islami.core.usecase.UseCase
+import com.islami.common.core.error.Result
+import com.islami.common.core.usecase.UseCase
 import com.islami.domain.repositories.FeedbackRepository
 
 class DeleteFeedbackMessageUseCase(
